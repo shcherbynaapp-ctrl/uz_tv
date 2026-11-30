@@ -1,0 +1,300 @@
+11-30 12:16:13.546  6415  6415 D AndroidRuntime: Shutting down VM
+11-30 12:16:19.122  6484  6484 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:19.124  6484  6484 I AndroidRuntime: Using default boot image
+11-30 12:16:19.124  6484  6484 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:19.173  6484  6484 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:20.201  6484  6484 D AndroidRuntime: Shutting down VM
+11-30 12:16:21.704   519  1831 D CoreBackPreview: Window{3c5bac1 u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c55943, mPriority=0, mIsAnimationCallback=false}
+11-30 12:16:21.989   519  1831 I ImeTracker: uz.efir.tv:da64bca1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:16:21.989   519  1831 I ImeTracker: uz.efir.tv:da64bca1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:16:22.066  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:16:25.293  6536  6536 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:25.296  6536  6536 I AndroidRuntime: Using default boot image
+11-30 12:16:25.296  6536  6536 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:25.346  6536  6536 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:26.381  6536  6536 D AndroidRuntime: Shutting down VM
+11-30 12:16:27.476   519   538 D CoreBackPreview: Window{3c5bac1 u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback null
+11-30 12:16:27.490   519  1835 W InputManager-JNI: Input channel object '3c5bac1 uz.efir.tv/uz.efir.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:16:27.529   519   538 I ImeTracker: uz.efir.tv:3c354be8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:16:27.530   519   538 I ImeTracker: uz.efir.tv:3c354be8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:16:27.535  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:16:29.500  6574  6574 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:29.502  6574  6574 I AndroidRuntime: Using default boot image
+11-30 12:16:29.502  6574  6574 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:29.552  6574  6574 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:30.574  6574  6574 D AndroidRuntime: Shutting down VM
+11-30 12:16:37.497  6649  6649 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:37.502  6649  6649 I AndroidRuntime: Using default boot image
+11-30 12:16:37.502  6649  6649 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:37.587  6649  6649 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:38.636  6649  6649 D AndroidRuntime: Shutting down VM
+11-30 12:16:39.726  6679  6679 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:39.729  6679  6679 I AndroidRuntime: Using default boot image
+11-30 12:16:39.729  6679  6679 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:39.779  6679  6679 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:40.809  6679  6679 D AndroidRuntime: Shutting down VM
+11-30 12:16:44.693  6702  6702 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:44.695  6702  6702 I AndroidRuntime: Using default boot image
+11-30 12:16:44.695  6702  6702 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:44.746  6702  6702 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:45.774  6702  6702 D AndroidRuntime: Shutting down VM
+11-30 12:16:46.837  6732  6732 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:46.839  6732  6732 I AndroidRuntime: Using default boot image
+11-30 12:16:46.839  6732  6732 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:46.892  6732  6732 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:47.919  6732  6732 D AndroidRuntime: Shutting down VM
+11-30 12:16:53.803  6834  6834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:53.806  6834  6834 I AndroidRuntime: Using default boot image
+11-30 12:16:53.806  6834  6834 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:53.854  6834  6834 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:54.877  6834  6834 D AndroidRuntime: Shutting down VM
+11-30 12:16:55.946  6863  6863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:16:55.948  6863  6863 I AndroidRuntime: Using default boot image
+11-30 12:16:55.948  6863  6863 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:16:55.996  6863  6863 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:16:57.019  6863  6863 D AndroidRuntime: Shutting down VM
+11-30 12:17:01.910  6892  6892 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:01.913  6892  6892 I AndroidRuntime: Using default boot image
+11-30 12:17:01.913  6892  6892 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:01.961  6892  6892 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:02.985  6892  6892 D AndroidRuntime: Shutting down VM
+11-30 12:17:04.060  6929  6929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:04.062  6929  6929 I AndroidRuntime: Using default boot image
+11-30 12:17:04.062  6929  6929 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:04.113  6929  6929 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:05.141  6929  6929 D AndroidRuntime: Shutting down VM
+11-30 12:17:10.024  6950  6950 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:10.026  6950  6950 I AndroidRuntime: Using default boot image
+11-30 12:17:10.026  6950  6950 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:10.074  6950  6950 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:11.115  6950  6950 D AndroidRuntime: Shutting down VM
+11-30 12:17:15.631  6985  6985 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:15.633  6985  6985 I AndroidRuntime: Using default boot image
+11-30 12:17:15.633  6985  6985 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:15.686  6985  6985 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:16.720  6985  6985 D AndroidRuntime: Shutting down VM
+11-30 12:17:17.806  7016  7016 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:17.808  7016  7016 I AndroidRuntime: Using default boot image
+11-30 12:17:17.808  7016  7016 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:17.857  7016  7016 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:18.881  7016  7016 D AndroidRuntime: Shutting down VM
+11-30 12:17:23.769  7054  7054 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:23.771  7054  7054 I AndroidRuntime: Using default boot image
+11-30 12:17:23.771  7054  7054 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:23.821  7054  7054 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:24.843  7054  7054 D AndroidRuntime: Shutting down VM
+11-30 12:17:25.942  7083  7083 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:25.945  7083  7083 I AndroidRuntime: Using default boot image
+11-30 12:17:25.945  7083  7083 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:25.998  7083  7083 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:27.024  7083  7083 D AndroidRuntime: Shutting down VM
+11-30 12:17:35.947  7137  7137 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:35.958  7137  7137 I AndroidRuntime: Using default boot image
+11-30 12:17:35.958  7137  7137 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:36.082  7137  7137 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:37.115  7137  7137 D AndroidRuntime: Shutting down VM
+11-30 12:17:38.201  3261  3303 W uz.efir.tv: Cleared Reference was only reachable from finalizer (only reported once)
+11-30 12:17:41.213  7173  7173 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:17:41.215  7173  7173 I AndroidRuntime: Using default boot image
+11-30 12:17:41.215  7173  7173 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:17:41.265  7173  7173 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:17:42.292  7173  7173 D AndroidRuntime: Shutting down VM
+11-30 12:17:46.173   519  1790 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=uz.efir.tv/.player.PlayerActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+11-30 12:17:46.173   833   865 V WindowManagerShell: Transition requested: android.os.BinderProxy@24324e7 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity } baseActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} topActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.player.PlayerActivity} origActivity=null realActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} numActivities=2 lastActiveTime=185438 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d7f4894} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{dc72f3d uz.efir.tv.player.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-30 12:17:46.333   519   812 D ConnectivityService: requestNetwork for uid/pid:10192/3261 activeRequest: null callbackRequest: 155 [NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: uz.efir.tv UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-30 12:17:46.333   519   758 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: uz.efir.tv UnderlyingNetworks: Null] ]
+11-30 12:17:46.333   519   758 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: uz.efir.tv UnderlyingNetworks: Null] ]
+11-30 12:17:46.333   519   758 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: uz.efir.tv UnderlyingNetworks: Null] ]
+11-30 12:17:46.334   519   758 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: uz.efir.tv UnderlyingNetworks: Null] ]
+11-30 12:17:46.335   519   812 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/3261 AA=USAGE_MEDIA/CONTENT_TYPE_MOVIE clientId=android.media.AudioManager@a6be3ccandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@b205615 callingPack=uz.efir.tv req=1 flags=0x0 sdk=35
+11-30 12:17:46.400   519  1834 D CoreBackPreview: Window{a5e38f7 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d1409cd, mPriority=0, mIsAnimationCallback=false}
+11-30 12:17:46.519   833   865 V WindowManagerShell: onTransitionReady android.os.BinderProxy@24324e7: {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x461e332 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0xb932883 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:17:46.519   833   865 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x461e332 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0xb932883 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:17:46.520   519   541 I ActivityTaskManager: Displayed uz.efir.tv/.player.PlayerActivity for user 0: +345ms
+11-30 12:17:46.520   519   541 V WindowManager: Sent Transition #9 createdAt=11-30 12:17:46.169 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity } baseActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} topActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.player.PlayerActivity} origActivity=null realActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} numActivities=2 lastActiveTime=185438 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{a35a585 uz.efir.tv.player.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-30 12:17:46.520   519   541 V WindowManager:     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0xd1d4fef sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x71f94ce sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:17:46.520   833   865 V WindowManagerShell: start default transition animation, info = {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x461e332 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0xb932883 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:17:46.738   519  1834 I ImeTracker: uz.efir.tv:ea6aad64: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:17:46.738   519  1834 I ImeTracker: uz.efir.tv:ea6aad64: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:17:46.744  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:06.229  7238  7238 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:06.231  7238  7238 I AndroidRuntime: Using default boot image
+11-30 12:18:06.231  7238  7238 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:06.287  7238  7238 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:07.317  7238  7238 D AndroidRuntime: Shutting down VM
+11-30 12:18:09.987   519   895 D CoreBackPreview: Window{e8a3f14 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@33642fe, mPriority=0, mIsAnimationCallback=false}
+11-30 12:18:10.131   519   895 I ImeTracker: uz.efir.tv:80bbba13: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:18:10.131   519   895 I ImeTracker: uz.efir.tv:80bbba13: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:18:10.174  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:13.007  7278  7278 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:13.010  7278  7278 I AndroidRuntime: Using default boot image
+11-30 12:18:13.010  7278  7278 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:13.064  7278  7278 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:14.178  7278  7278 D AndroidRuntime: Shutting down VM
+11-30 12:18:16.775   519   901 D CoreBackPreview: Window{e8a3f14 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity}: Setting back callback null
+11-30 12:18:16.777   519   902 W InputManager-JNI: Input channel object 'e8a3f14 uz.efir.tv/uz.efir.tv.player.PlayerActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:18:16.810   519  1834 I ImeTracker: uz.efir.tv:397d6e0f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:18:16.810   519  1834 I ImeTracker: uz.efir.tv:397d6e0f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:18:16.814  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:18.969  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:19.184   519   901 I WindowManager: finishDrawing of orientation change: Window{a5e38f7 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity} 337ms
+11-30 12:18:19.192   519   541 V WindowManager:     info={id=10 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} leash=Surface(name=Task=8)/@0xf513224 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:0},{WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} m=CHANGE f=NONE p=WCT{RemoteToken{310c469 Display{#0 state=ON size=2400x1080 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xb49d34a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{RemoteToken{310c469 Display{#0 state=ON size=2400x1080 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x447257b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1}]}
+11-30 12:18:26.818  7363  7363 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:26.820  7363  7363 I AndroidRuntime: Using default boot image
+11-30 12:18:26.820  7363  7363 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:26.870  7363  7363 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:27.891  7363  7363 D AndroidRuntime: Shutting down VM
+11-30 12:18:29.557  3261  3261 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@uz.efir.tv>
+11-30 12:18:30.247  7396  7396 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:30.249  7396  7396 I AndroidRuntime: Using default boot image
+11-30 12:18:30.249  7396  7396 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:30.300  7396  7396 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:31.325  7396  7396 D AndroidRuntime: Shutting down VM
+11-30 12:18:33.863   519  1834 I WindowManager: finishDrawing of orientation change: Window{a5e38f7 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity} 199ms
+11-30 12:18:33.876   519   541 V WindowManager:     info={id=11 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} leash=Surface(name=Task=8)/@0xf513224 sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 1080, 2400) d=0 r=1->0:0},{WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} m=CHANGE f=NONE p=WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xb49d34a sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 1080, 2400) d=0 r=1->0:-1},{WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x447257b sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 1080, 2400) d=0 r=1->0:-1}]}
+11-30 12:18:34.293   519  1999 I ImeTracker: uz.efir.tv:76962264: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:18:34.293   519  1999 I ImeTracker: uz.efir.tv:76962264: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:18:34.365  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:38.582  7440  7440 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:38.584  7440  7440 I AndroidRuntime: Using default boot image
+11-30 12:18:38.584  7440  7440 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:38.633  7440  7440 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:39.661  7440  7440 D AndroidRuntime: Shutting down VM
+11-30 12:18:40.951   833   865 V WindowManagerShell: onTransitionReady android.os.BinderProxy@3f998af: {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x42584bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x7d2fc45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:18:40.951   519   541 V WindowManager:     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0xd1d4fef sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x71f94ce sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:18:40.951   833   865 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x42584bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x7d2fc45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:18:40.951   833   865 V WindowManagerShell: start default transition animation, info = {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity)/@0x42584bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x7d2fc45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:18:41.035   519   898 I ImeTracker: uz.efir.tv:3679a0b8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:18:41.036   519   898 I ImeTracker: uz.efir.tv:3679a0b8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:18:41.071  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:41.318   519   898 D CoreBackPreview: Window{a5e38f7 u0 uz.efir.tv/uz.efir.tv.player.PlayerActivity}: Setting back callback null
+11-30 12:18:41.319   519   898 W InputManager-JNI: Input channel object 'a5e38f7 uz.efir.tv/uz.efir.tv.player.PlayerActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:18:41.321   519   898 W InputManager-JNI: Input channel object 'Letterbox_fullWindow_ActivityRecord{52b8f5d u0 uz.efir.tv/.player.PlayerActivity t8} (client)' was disposed without first being removed with the input manager!
+11-30 12:18:44.933  7490  7490 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:44.935  7490  7490 I AndroidRuntime: Using default boot image
+11-30 12:18:44.935  7490  7490 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:44.985  7490  7490 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:46.013  7490  7490 D AndroidRuntime: Shutting down VM
+11-30 12:18:47.065  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:47.131  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:47.216   519   902 I WindowManager: finishDrawing of relaunch: Window{55f5e0b u0 uz.efir.tv/uz.efir.tv.ui.MainActivity} 10ms
+11-30 12:18:47.281   519  1999 D CoreBackPreview: Window{55f5e0b u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback null
+11-30 12:18:47.282   519  1999 W InputManager-JNI: Input channel object '55f5e0b uz.efir.tv/uz.efir.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:18:47.295  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:47.338  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:47.382   519  1765 D CoreBackPreview: Window{1c73d77 u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7222b4e, mPriority=0, mIsAnimationCallback=false}
+11-30 12:18:47.400  3261  3303 I uz.efir.tv: Background young concurrent copying GC freed 174167(7598KB) AllocSpace objects, 62(3512KB) LOS objects, 38% free, 17MB/28MB, paused 22us,13us total 139.815ms
+11-30 12:18:47.567   519   541 V WindowManager:     info={id=13 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=2560x1600 ROTATION_0}}} leash=Surface(name=WindowToken{9bc8a25 type=2024 android.os.BinderProxy@1671e1c})/@0xca7687c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=2560x1600 ROTATION_0}}} leash=Surface(name=WindowToken{446df33 type=2024 android.os.BinderProxy@12c86a2})/@0x109b36f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=2560x1600 ROTATION_0}}} leash=Surface(name=WindowToken{ec7ac7c type=2000 android.os.BinderProxy@f26fa4e})/@0x1f91122 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0},{WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} leash=Surface(name=Task=8)/@0xf513224 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0},{WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} m=CHANGE f=NONE p=WCT{RemoteToken{310c469 Display{#0 state=ON size=2560x1600 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xb49d34a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0},{WCT{RemoteToken{310c469 Display{#0 state=ON size=2560x1600 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x447257b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2560, 1600) d=0}]}
+11-30 12:18:47.604  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:47.671   519   812 I ImeTracker: uz.efir.tv:7b97ad15: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:18:47.671   519   812 I ImeTracker: uz.efir.tv:7b97ad15: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:18:47.675  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:18:47.774  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:48.101  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:18:49.075  1097  1155 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:18:55.269  7563  7563 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:55.272  7563  7563 I AndroidRuntime: Using default boot image
+11-30 12:18:55.272  7563  7563 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:55.342  7563  7563 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:56.385  7563  7563 D AndroidRuntime: Shutting down VM
+11-30 12:18:57.512  7593  7593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:18:57.515  7593  7593 I AndroidRuntime: Using default boot image
+11-30 12:18:57.515  7593  7593 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:18:57.566  7593  7593 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:18:58.588  7593  7593 D AndroidRuntime: Shutting down VM
+11-30 12:19:03.475  7615  7615 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:03.478  7615  7615 I AndroidRuntime: Using default boot image
+11-30 12:19:03.478  7615  7615 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:03.531  7615  7615 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:04.554  7615  7615 D AndroidRuntime: Shutting down VM
+11-30 12:19:05.697  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:19:05.744  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:19:05.744   519   812 I WindowManager: finishDrawing of relaunch: Window{1c73d77 u0 uz.efir.tv/uz.efir.tv.ui.MainActivity} 70ms
+11-30 12:19:05.800   519   898 D CoreBackPreview: Window{1c73d77 u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback null
+11-30 12:19:05.800   519   812 W InputManager-JNI: Input channel object '1c73d77 uz.efir.tv/uz.efir.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:19:05.867  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:19:05.879   519  1758 D CoreBackPreview: Window{8ffac5c u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@17027d5, mPriority=0, mIsAnimationCallback=false}
+11-30 12:19:06.245   519   541 V WindowManager:     info={id=16 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} leash=Surface(name=WindowToken{9bc8a25 type=2024 android.os.BinderProxy@1671e1c})/@0xca7687c sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} leash=Surface(name=WindowToken{446df33 type=2024 android.os.BinderProxy@12c86a2})/@0x109b36f sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} leash=Surface(name=WindowToken{ec7ac7c type=2000 android.os.BinderProxy@f26fa4e})/@0x1f91122 sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} leash=Surface(name=Task=8)/@0xf513224 sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{7ae3964 DefaultTaskDisplayArea@121605540}} m=CHANGE f=NONE p=WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xb49d34a sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{310c469 Display{#0 state=ON size=1080x2400 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x447257b sb=Rect(0, 0 - 2560, 1600) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:19:06.358  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:19:06.421   519  1834 I ImeTracker: uz.efir.tv:fbaf462f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:19:06.421   519  1834 I ImeTracker: uz.efir.tv:fbaf462f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:19:06.435  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, true)
+11-30 12:19:06.439  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:19:06.747  1097  1155 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:19:09.719   519  1758 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+11-30 12:19:09.719   833   865 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:19:13.782  7681  7681 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:13.784  7681  7681 I AndroidRuntime: Using default boot image
+11-30 12:19:13.784  7681  7681 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:13.836  7681  7681 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:14.872  7681  7681 D AndroidRuntime: Shutting down VM
+11-30 12:19:17.792  7704  7704 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:17.794  7704  7704 I AndroidRuntime: Using default boot image
+11-30 12:19:17.794  7704  7704 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:17.845  7704  7704 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:18.883  7704  7704 D AndroidRuntime: Shutting down VM
+11-30 12:19:19.719   519   812 V SplashScreenExceptionList: SplashScreen checking exception for package uz.efir.tv (target sdk:35) -> false
+11-30 12:19:19.720   519   812 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=uz.efir.tv cmp=uz.efir.tv/.ui.MainActivity} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+11-30 12:19:19.726   833   865 V WindowManagerShell: Transition requested: android.os.BinderProxy@f9246c4 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity } baseActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} topActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} origActivity=null realActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} numActivities=1 lastActiveTime=278984 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@27009ad} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{57504e2 uz.efir.tv.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-30 12:19:19.728   519   895 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity t8 f}}
+11-30 12:19:19.728  3261  3261 I uz.efir.tv: System.exit called, status: 0
+11-30 12:19:19.728  3261  3261 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+11-30 12:19:19.737   519   898 D CoreBackPreview: Window{8537f95 u0 Splash Screen uz.efir.tv}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f250c9b, mPriority=0, mIsAnimationCallback=false}
+11-30 12:19:19.768   519  1999 I ActivityManager: Process uz.efir.tv (pid 3261) has died: fg  TOP 
+11-30 12:19:19.768   519   901 I ImeTracker: uz.efir.tv:8cd2ac1b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+11-30 12:19:19.768   519   901 I ImeTracker: uz.efir.tv:8cd2ac1b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:19:19.768   519  1827 I WindowManager: WIN DEATH: Window{8ffac5c u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:19:19.768   519  1827 W InputManager-JNI: Input channel object '8ffac5c uz.efir.tv/uz.efir.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+11-30 12:19:19.797   519   554 I ActivityManager: Start proc 7729:uz.efir.tv/u0a192 for top-activity {uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:19:19.836  7729  7729 I uz.efir.tv: Using CollectorTypeCC GC.
+11-30 12:19:19.836  7729  7729 W uz.efir.tv: Unexpected CPU variant for x86: x86_64.
+11-30 12:19:19.836  7729  7729 W uz.efir.tv: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-30 12:19:19.837  7729  7729 E uz.efir.tv: Not starting debugger since process cannot load the jdwp agent.
+11-30 12:19:19.841   519  1834 I ActivityTaskManager: Process uz.efir.tv restarted
+11-30 12:19:19.844   833   865 V WindowManagerShell: onTransitionReady android.os.BinderProxy@f9246c4: {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{cd609e u0 uz.efir.tv/.ui.MainActivity)/@0xdd1aa5c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x355c165 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:19:19.844   833   865 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{cd609e u0 uz.efir.tv/.ui.MainActivity)/@0xdd1aa5c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x355c165 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:19:19.845   833   865 V WindowManagerShell: start default transition animation, info = {id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{cd609e u0 uz.efir.tv/.ui.MainActivity)/@0xdd1aa5c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x355c165 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:19:19.845   519   541 V WindowManager: Sent Transition #19 createdAt=11-30 12:19:19.718 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity } baseActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} topActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} origActivity=null realActivity=ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity} numActivities=1 lastActiveTime=278984 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{b20 Task{c7915f #8 type=standard A=10192:uz.efir.tv}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{ba6d05a uz.efir.tv.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-30 12:19:19.845   519   541 V WindowManager:     info={id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{cd609e u0 uz.efir.tv/.ui.MainActivity)/@0x1d4977c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity)/@0x71f94ce sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+11-30 12:19:19.910   519  1834 W WindowManager: Exception thrown during dispatchAppVisibility Window{8ffac5c u0 uz.efir.tv/uz.efir.tv.ui.MainActivity EXITING}
+11-30 12:19:19.912   519  1834 W WindowManager: Failed to deliver inset control state change to w=Window{8ffac5c u0 uz.efir.tv/uz.efir.tv.ui.MainActivity EXITING}
+11-30 12:19:19.918  7729  7729 D nativeloader: Configuring clns-6 for other apk /data/app/~~FWlcjX6oywpQ3WfS-pc91w==/uz.efir.tv-vPWLuW5xWPcIQYblsNdKvA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~FWlcjX6oywpQ3WfS-pc91w==/uz.efir.tv-vPWLuW5xWPcIQYblsNdKvA==/lib/x86_64:/data/app/~~FWlcjX6oywpQ3WfS-pc91w==/uz.efir.tv-vPWLuW5xWPcIQYblsNdKvA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/uz.efir.tv
+11-30 12:19:19.929  7729  7729 V GraphicsEnvironment: ANGLE GameManagerService for uz.efir.tv: false
+11-30 12:19:19.929  7729  7729 V GraphicsEnvironment: uz.efir.tv is not listed in per-application setting
+11-30 12:19:19.991   519  1999 D CoreBackPreview: Window{b22b52d u0 uz.efir.tv/uz.efir.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8316aae, mPriority=0, mIsAnimationCallback=false}
+11-30 12:19:20.218   519   544 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{d4d35fe u0 uz.efir.tv/.ui.MainActivity t-1 f}}
+11-30 12:19:20.750   519   541 I ActivityTaskManager: Displayed uz.efir.tv/.ui.MainActivity for user 0: +1s32ms
+11-30 12:19:20.775   519   812 D CoreBackPreview: Window{8537f95 u0 Splash Screen uz.efir.tv EXITING}: Setting back callback null
+11-30 12:19:20.775   519  1999 W InputManager-JNI: Input channel object '8537f95 Splash Screen uz.efir.tv (client)' was disposed without first being removed with the input manager!
+11-30 12:19:20.826   519  1834 I ImeTracker: uz.efir.tv:3fa4741c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-30 12:19:20.826   519  1834 I ImeTracker: uz.efir.tv:3fa4741c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:19:20.834  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=uz.efir.tv fieldId=0 fieldName=null extras=null}, false)
+11-30 12:19:20.859   519  1999 W ProcessStats: Tracking association SourceState{87625d1 uz.efir.tv/10192 BTop #13155} whose proc state 2 is better than process ProcessState{f92e983 com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (5 skipped)
+11-30 12:19:22.811   519  1827 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=uz.efir.tv/.ui.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+11-30 12:19:22.811   833   865 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{uz.efir.tv/uz.efir.tv.ui.MainActivity}
+11-30 12:19:25.513  7729  7842 D ProfileInstaller: Skipping profile installation for uz.efir.tv
+11-30 12:19:47.857  7852  7852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:47.859  7852  7852 I AndroidRuntime: Using default boot image
+11-30 12:19:47.859  7852  7852 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:47.909  7852  7852 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:48.969  7852  7852 D AndroidRuntime: Shutting down VM
+11-30 12:19:50.088  7881  7881 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:50.091  7881  7881 I AndroidRuntime: Using default boot image
+11-30 12:19:50.091  7881  7881 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:50.141  7881  7881 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:51.175  7881  7881 D AndroidRuntime: Shutting down VM
+11-30 12:19:57.059  7907  7907 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:57.061  7907  7907 I AndroidRuntime: Using default boot image
+11-30 12:19:57.061  7907  7907 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:57.111  7907  7907 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:19:58.149  7907  7907 D AndroidRuntime: Shutting down VM
+11-30 12:19:59.216  7939  7939 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:19:59.218  7939  7939 I AndroidRuntime: Using default boot image
+11-30 12:19:59.218  7939  7939 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:19:59.270  7939  7939 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:20:00.299  7939  7939 D AndroidRuntime: Shutting down VM
+11-30 12:20:05.180  7967  7967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:20:05.182  7967  7967 I AndroidRuntime: Using default boot image
+11-30 12:20:05.182  7967  7967 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:20:05.231  7967  7967 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:20:06.260  7967  7967 D AndroidRuntime: Shutting down VM
