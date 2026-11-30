@@ -105,11 +105,16 @@ def collect(channels, byname, excluded, bad_url):
         # фільтр не дає зіставити за назвою, наприклад, чужий канал «Sport».
         line, _, gfilter = line.partition(" | ")
         repo, path = line.split(" ", 1)
+        local = repo == "local"
         id_only = gfilter == "id-only"
         grx = re.compile(gfilter, re.I) if gfilter and not id_only else None
         url = f"{RAW}/{repo}/HEAD/" + urllib.parse.quote(path)
         try:
-            text = fetch(url)
+            if local:
+                with open(os.path.join(HERE, path), encoding="utf-8") as lf:
+                    text = lf.read()
+            else:
+                text = fetch(url)
         except Exception as e:  # джерело могли видалити: просто пропускаємо
             print(f"! {repo}/{path}: {e}", file=sys.stderr)
             stats.append(dict(source=f"{repo}/{path}", error=str(e)))
@@ -272,7 +277,7 @@ def main():
     results = {}
     if not args.no_check:
         with cf.ThreadPoolExecutor(args.workers) as ex:
-            futs = {ex.submit(check, s): s["url"] for _, s in flat}
+            futs = {ex.submit(check, s): s["url"] for _, s in flat if "youtube.com/" not in s["url"]}
             for n, f in enumerate(cf.as_completed(futs), 1):
                 results[futs[f]] = f.result()
                 if n % 50 == 0:
@@ -280,10 +285,10 @@ def main():
 
     def keep(s):
         """У плейлист йде робочий потік або той, що з-за кордону відповідає 403 (ймовірно, геоблок)."""
-        if args.no_check or s["url"] in relay_urls:
+        if args.no_check or s["url"] in relay_urls or "youtube.com/" in s["url"]:
             return True  # адресу ретранслятора лишаємо завжди: перевірка з-за кордону може не збігтися з ним у часі
-        r = results[s["url"]]
-        return r["ok"] or r.get("http") in (401, 403, 451)
+        r = results.get(s["url"]) or {}
+        return r.get("ok") or r.get("http") in (401, 403, 451)
 
     def rank(s):
         r = results.get(s["url"]) or {}

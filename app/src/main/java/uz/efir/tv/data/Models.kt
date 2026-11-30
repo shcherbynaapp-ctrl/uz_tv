@@ -9,7 +9,10 @@ data class Stream(
     val labels: List<String> = emptyList(),
     val userAgent: String? = null,
     val referrer: String? = null,
-)
+) {
+    /** Прямий ефір на офіційному YouTube-каналі: відкривається в застосунку YouTube. */
+    val isYouTube: Boolean get() = url.contains("youtube.com/", ignoreCase = true) || url.contains("youtu.be/", ignoreCase = true)
+}
 
 data class Channel(
     /** Стабільний ідентифікатор: tvg-id з плейлиста або нормалізована назва. */

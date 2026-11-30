@@ -59,7 +59,34 @@ object StreamChecker {
 
     private fun resolve(base: String, ref: String): String = URL(URL(base), ref).toString()
 
+    /** YouTube: сторінка /live каналу містить "isLiveNow":true, лише коли йде прямий ефір. */
+    private fun checkYouTube(stream: Stream, timeoutMs: Int): Boolean = try {
+        val conn = (URL(stream.url).openConnection() as java.net.HttpURLConnection).apply {
+            connectTimeout = timeoutMs
+            readTimeout = timeoutMs
+            setRequestProperty("User-Agent", Http.DEFAULT_USER_AGENT)
+            setRequestProperty("Accept-Language", "en")
+            // Без цього в Європі YouTube перенаправляє на сторінку згоди з cookies.
+            setRequestProperty("Cookie", "SOCS=CAI; CONSENT=YES+1")
+        }
+        try {
+            if (conn.responseCode !in 200..299) false
+            else conn.inputStream.bufferedReader().use { r ->
+                val buf = CharArray(1 shl 20)
+                var n = 0
+                while (n < buf.size) { val k = r.read(buf, n, buf.size - n); if (k <= 0) break; n += k }
+                val html = String(buf, 0, n)
+                html.contains("\"isLiveNow\":true") || html.contains("\"isLive\":true")
+            }
+        } finally {
+            conn.disconnect()
+        }
+    } catch (e: Exception) {
+        false
+    }
+
     fun check(stream: Stream, timeoutMs: Int = 8_000): Boolean {
+        if (stream.isYouTube) return checkYouTube(stream, timeoutMs + 4_000)
         val first = fetch(stream.url, stream, 64 * 1024, timeoutMs) ?: return false
         if (first.code !in 200..299 || first.bytes.isEmpty()) return false
         if (!isPlaylist(first)) {

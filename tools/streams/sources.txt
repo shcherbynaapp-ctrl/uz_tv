@@ -2,6 +2,7 @@
 # Формат: <власник/репозиторій> <шлях у репозиторії> [| фільтр group-title]. Перший рядок (iptv-org) додаток
 # уже читає сам, тож його потоки йдуть лише в uz-all.m3u, а в uz-extra.m3u потрапляє тільки те, чого в iptv-org немає.
 iptv-org/iptv streams/uz.m3u
+local manual.m3u
 kilirushi/iptv uz.m3u
 gpucc/iptv_nexus iptv/streams/uz.m3u
 mooritexxx/IPTV-Channels streams/uz.m3u

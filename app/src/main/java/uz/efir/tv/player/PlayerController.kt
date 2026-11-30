@@ -154,6 +154,19 @@ class PlayerController(private val context: Context, val playlist: List<String>,
     }
 
     private fun load(stream: Stream, forceHls: Boolean) {
+        if (stream.isYouTube) {
+            // Офіційний ефір на YouTube відтворюємо в застосунку YouTube (або в браузері).
+            player.stop()
+            buffering = false
+            runCatching {
+                context.startActivity(
+                    android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(stream.url))
+                        .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+                )
+            }
+            error = tr("Kanal YouTube’da ochildi", "Канал открыт в YouTube")
+            return
+        }
         val http = DefaultHttpDataSource.Factory()
             .setUserAgent(stream.userAgent ?: Http.DEFAULT_USER_AGENT)
             .setAllowCrossProtocolRedirects(true)

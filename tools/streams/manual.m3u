@@ -1,0 +1,17 @@
+#EXTM3U
+# Офіційні потоки і прямі ефіри, знайдені вручну (сайти мовників і їхні YouTube-канали).
+# YouTube-посилання застосунок відкриває в застосунку YouTube; працюють з будь-якої країни, коли йде ефір.
+#EXTINF:-1 tvg-id="FutbolTV.uz@HD" group-title="Sports",Futbol TV (1080p)
+https://stream3.cinerama.uz/1010/video.m3u8
+#EXTINF:-1 tvg-id="YangiKulguTV.uz@SD" group-title="Comedy",YangiKulgu TV [YouTube]
+https://www.youtube.com/channel/UC9OpmkDt-iR0sNAL29_zPJw/live
+#EXTINF:-1 tvg-id="RizaNovaTV.uz@SD" group-title="Entertainment",RizaNova TV [YouTube]
+https://www.youtube.com/channel/UCDPnSqLmYqHadD6VkrRiarg/live
+#EXTINF:-1 tvg-id="Navo.uz@SD" group-title="General",Navo [YouTube]
+https://www.youtube.com/channel/UCJulUprbsYQg5oDfmAnAtwg/live
+#EXTINF:-1 tvg-id="ZorTV.uz@SD" group-title="Entertainment",Zo'r TV [YouTube]
+https://www.youtube.com/channel/UCisKdSbTsPt16yGuN4iNgrA/live
+#EXTINF:-1 tvg-id="Ozbekiston24.uz@SD" group-title="News",O'zbekiston 24 [YouTube]
+https://www.youtube.com/channel/UCX0RHYhfnjGXSI2qkEr7Wgw/live
+#EXTINF:-1 tvg-id="AzonTV.uz@SD" group-title="Religious",Azon TV [YouTube]
+https://www.youtube.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ/live

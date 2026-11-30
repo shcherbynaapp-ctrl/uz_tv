@@ -107,7 +107,9 @@ object M3uParser {
             val first = list.first()
             val streams = list.map { it.stream }
                 .distinctBy { it.url }
-                .sortedWith(compareBy<Stream> { "Geo-blocked" in it.labels }
+                // YouTube завжди останнім: він відкривається в іншому застосунку.
+                .sortedWith(compareBy<Stream> { it.isYouTube }
+                    .thenBy { "Geo-blocked" in it.labels }
                     .thenBy { "Not 24/7" in it.labels }
                     .thenByDescending { qualityRank(it.quality) })
             Channel(
