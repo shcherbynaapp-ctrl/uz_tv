@@ -21,7 +21,7 @@ tap "Hududlar";   shot 07-regions 5
 tap "Sevimlilar"; shot 08-favorites 4
 tap "Yana";       shot 09-more 4
 adb shell input swipe 540 1800 540 500 400; shot 10-more-scroll 3
-tap "Bosh sahifa"; shot 11-home-again 4
+tap "Asosiy"; shot 11-home-again 4
 tap "Teledastur"; shot 12-guide 8
 adb shell input keyevent KEYCODE_BACK; sleep 3
 tap "Kanallar"; sleep 3; adb shell input tap 540 900; shot 13-player 20

@@ -162,6 +162,9 @@ def check(s, timeout=12):
     t0 = time.time()
     try:
         code, final, ctype, body = _get(s["url"], s["ua"], s["ref"], 512 * 1024, timeout)
+        # cinerama.uz та подібні за межами Узбекистану перенаправляють на заглушку /blocked/.
+        if "/blocked/" in final:
+            return dict(ok=False, http=451, error="геоблок (заглушка /blocked/)")
         text = body[:200000].decode("utf-8", "replace")
         if "#EXTM3U" not in text[:1024]:
             if "<MPD" in text[:4096]:

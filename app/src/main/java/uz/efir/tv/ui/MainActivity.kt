@@ -68,7 +68,7 @@ import uz.efir.tv.player.PlayerActivity
 private data class Tab(val title: String, val icon: ImageVector)
 
 private val tabs = listOf(
-    Tab(tr("Bosh sahifa", "Главная"), Icons.Outlined.Home),
+    Tab(tr("Asosiy", "Главная"), Icons.Outlined.Home),
     Tab(tr("Kanallar", "Каналы"), Icons.Outlined.LiveTv),
     Tab(tr("Hududlar", "Регионы"), Icons.Outlined.Place),
     Tab(tr("Sevimlilar", "Избранное"), Icons.Outlined.FavoriteBorder),
