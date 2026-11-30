@@ -106,6 +106,9 @@ def parse_time(v):
         return None
 
 
+UNMATCHED = set()
+
+
 def scan(path, ids, byname, t_from, t_to):
     """Повертає ({cid: [programme elements]}, {cid: назва в джерелі})."""
     mapping, names = {}, {}
@@ -136,6 +139,8 @@ def scan(path, ids, byname, t_from, t_to):
             if cid:
                 mapping[xid] = cid
                 names[cid] = dn[0] if dn else xid
+            elif any(HINT.search(n) for n in dn) or HINT.search(xid):
+                UNMATCHED.add(f"{xid} | {' / '.join(dn)}")
             el.clear()
         elif el.tag == "programme":
             cid = mapping.get(el.get("channel"))
@@ -203,6 +208,7 @@ def main():
              f"Каналів з програмою: {len(best)} з {len(ids)}, передач: {total}", ""]
     lines += [f"{cid}: {best[cid][0]} ({best[cid][1]})" for cid in sorted(best)]
     lines += ["", "Джерела:"] + report
+    lines += ["", "Канали з ознакою Узбекистану, які не вдалося зіставити з каталогом:"] + sorted(UNMATCHED)
     if args.stats:
         with open(args.stats, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")

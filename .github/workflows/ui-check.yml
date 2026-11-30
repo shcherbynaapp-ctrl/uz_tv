@@ -1,6 +1,10 @@
 name: Перевірка на емуляторі
 
 on:
+  push:
+    paths:
+      - "tools/ui/**"
+      - ".github/workflows/ui-check.yml"
   workflow_dispatch:
 
 permissions:

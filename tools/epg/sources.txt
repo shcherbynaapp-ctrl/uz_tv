@@ -4,3 +4,7 @@ https://iptvx.one/epg/epg_noarch.xml.gz
 http://epg.it999.ru/epg.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
 https://iptv-epg.org/files/epg-uz.xml.gz
+https://iptvx.one/epg/epg.xml.gz
+http://epg.one/epg2.xml.gz
+https://epg.pw/xmltv/epg_UZ.xml.gz
+https://www.open-epg.com/files/uzbekistan1.xml.gz
