@@ -1,19 +1,150 @@
-Оновлено: 2026-11-30 11:59 UTC
-Каналів з програмою: 10 з 72, передач: 462
+Оновлено: 2026-11-30 12:03 UTC
+Каналів з програмою: 23 з 72, передач: 1007
 
+Aqlvoy.uz: 24 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Bolajon.uz: 67 (https://iptvx.one/epg/epg_noarch.xml.gz)
+DasturxonTV.uz: 27 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Dunyoboylab.uz: 2 (https://iptvx.one/epg/epg_noarch.xml.gz)
-FTV.uz: 44 (https://iptvx.one/epg/epg_noarch.xml.gz)
+FTV.uz: 43 (https://iptvx.one/epg/epg_noarch.xml.gz)
 FutbolTV.uz: 72 (http://epg.it999.ru/epg.xml.gz)
 Kinoteatr.uz: 47 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Madaniyatvamarifat.uz: 68 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Mahalla.uz: 2 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Milliy.uz: 38 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Navo.uz: 21 (https://iptvx.one/epg/epg_noarch.xml.gz)
-Ozbekiston.uz: 2 (https://iptvx.one/epg/epg_noarch.xml.gz)
-Ozbekiston24.uz: 52 (https://iptvx.one/epg/epg_noarch.xml.gz)
+NurafshonTV.uz: 66 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Ozbekiston.uz: 1 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Ozbekiston24.uz: 112 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+OzbekistonTarixi.uz: 69 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+RenessansTV.uz: 42 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+SevimliTV.uz: 45 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Sport.uz: 69 (https://iptvx.one/epg/epg_noarch.xml.gz)
+TaraqqiyotTV.uz: 57 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Toshkent.uz: 86 (https://iptvx.one/epg/epg_noarch.xml.gz)
+UzReportTV.uz: 39 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Yoshlar.uz: 28 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+ZorTV.uz: 76 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 
 Джерела:
-https://iptvx.one/epg/epg_noarch.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 44), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 2), Ozbekiston24.uz (Ozbekiston 24 [UZ], 52), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
+https://iptvx.one/epg/epg_noarch.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 43), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 1), Ozbekiston24.uz (Ozbekiston 24 [UZ], 51), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
 http://epg.it999.ru/epg.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 72)
 https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz: каналів 0: 
 https://iptv-epg.org/files/epg-uz.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
+https://iptvx.one/epg/epg.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 43), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 1), Ozbekiston24.uz (Ozbekiston 24 [UZ], 51), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
+http://epg.one/epg2.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 72)
+https://epg.pw/xmltv/epg_UZ.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
+https://www.open-epg.com/files/uzbekistan1.xml.gz: каналів 22: Aqlvoy.uz (Aqlvoy.uz, 24), Bolajon.uz (Bolajon.uz, 52), DasturxonTV.uz (Dasturxon-TV.uz, 27), Dunyoboylab.uz (Dunyo bo`ylab HD.uz, 1), FTV.uz (FTV HD.uz, 32), Kinoteatr.uz (Kinoteatr.uz, 36), Madaniyatvamarifat.uz (Madaniyat va Marifat.uz, 68), Mahalla.uz (Mahalla.uz, 2), Milliy.uz (Milliy TV.uz, 38), Navo.uz (Navo.uz, 20), NurafshonTV.uz (Nurafshon TV.uz, 66), Ozbekiston.uz (Ozbekiston.uz, 1), Ozbekiston24.uz (Ozbekiston 24.uz, 112), OzbekistonTarixi.uz (O'zbekiston Tarixi HD.uz, 69), RenessansTV.uz (Renessans TV.uz, 42), SevimliTV.uz (Sevimli TV.uz, 45), Sport.uz (Sport UZ.uz, 52), TaraqqiyotTV.uz (Taraqqiyot TV.uz, 57), Toshkent.uz (Toshkent.uz, 66), UzReportTV.uz (UzReport HD.uz, 39), Yoshlar.uz (Yoshlar HD.uz, 28), ZorTV.uz (ZOR TV.uz, 76)
+
+Канали з ознакою Узбекистану, які не вдалося зіставити з каталогом:
+11959 | BollywooD UZ
+1HD.uz | 1HD.uz
+24KZ HD.uz | 24KZ HD.uz
+365 Дней ТВ HD.uz | 365 Дней ТВ HD.uz
+365 Дней ТВ.uz | 365 Дней ТВ.uz
+6335 | UZ SWIRIDENKO TV HD / UZ Swiridenko TV HD
+6336 | UZ SWIRIDENKO TV HD 2 / UZ Swiridenko TV HD 2
+BBC World News.uz | BBC World News.uz
+Bollywood HD.uz | Bollywood HD.uz
+Bridge Classic.uz | Bridge Classic.uz
+Cinema.uz | Cinema.uz
+Deutsche Welle.uz | Deutsche Welle.uz
+Duck TV HD.uz | Duck TV HD.uz
+English Class.uz | English Class.uz
+Euronews.uz | Euronews.uz
+France 24 HD.uz | France 24 HD.uz
+Gulli Girl.uz | Gulli Girl.uz
+HDL.uz | HDL.uz
+Hollywood HD.uz | Hollywood HD.uz
+INSIGHT HD.uz | INSIGHT HD.uz
+KBS World.uz | KBS World.uz
+KHL.uz | KHL.uz
+MMA-TV.COM HD.uz | MMA-TV.COM HD.uz
+Mening Yurtim.uz | Mening Yurtim.uz
+Mezzo Live HD.uz | Mezzo Live HD.uz
+Museum TV HD.uz | Museum TV HD.uz
+My Zen TV HD.uz | My Zen TV HD.uz
+Ocean TV.uz | Ocean TV.uz
+Ru.TV.uz | Ru.TV.uz
+SETANTA SPORTS 1.uz | SETANTA SPORTS 1.uz
+SETANTA SPORTS 2.uz | SETANTA SPORTS 2.uz
+TelecomTV.uz | TelecomTV.uz
+TiJi.uz | TiJi.uz
+Trace Sports Stars HD.uz | Trace Sports Stars HD.uz
+Zooпарк.uz | Zooпарк.uz
+setanta1-uz | Setanta 1 [UZ] / Setanta 1 HD [UZ] / Setanta Sports 1 [UZ] / Setanta Sports 1 HD [UZ]
+setanta2-uz | Setanta 2 [UZ] / Setanta 2 HD [UZ] / Setanta Sports 2 [UZ] / Setanta Sports 2 HD [UZ]
+uzsport-2 | Sport 2 [UZ] / Sport 2 [UZ] / UzSport 2 / Sport 2 HD [UZ]
+Авто 24.uz | Авто 24.uz
+Авто Плюс HD.uz | Авто Плюс HD.uz
+Авто Плюс.uz | Авто Плюс.uz
+Арсенал HD.uz | Арсенал HD.uz
+В гостях у сказки HD.uz | В гостях у сказки HD.uz
+В гостях у сказки.uz | В гостях у сказки.uz
+В мире животных HD.uz | В мире животных HD.uz
+Вопросы и ответы.uz | Вопросы и ответы.uz
+Глазами туриста HD.uz | Глазами туриста HD.uz
+Доктор HD.uz | Доктор HD.uz
+Домашние животные.uz | Домашние животные.uz
+Дорама HD.uz | Дорама HD.uz
+Драйв.uz | Драйв.uz
+Живая планета.uz | Живая планета.uz
+Живая природа HD.uz | Живая природа HD.uz
+Живи HD.uz | Живи HD.uz
+Живи активно HD.uz | Живи активно HD.uz
+Живи.uz | Живи.uz
+Загородная жизнь.uz | Загородная жизнь.uz
+Загородный Int.uz | Загородный Int.uz
+Здоровое ТВ.uz | Здоровое ТВ.uz
+Индийское кино.uz | Индийское кино.uz
+История.uz | История.uz
+Калейдоскоп.uz | Калейдоскоп.uz
+Капитан фантастика HD.uz | Капитан фантастика HD.uz
+Кинокомедия HD.uz | Кинокомедия HD.uz
+Кинокомедия.uz | Кинокомедия.uz
+Киномикс HD.uz | Киномикс HD.uz
+Киномикс.uz | Киномикс.uz
+Кинопремьера HD.uz | Кинопремьера HD.uz
+Киносвидание.uz | Киносвидание.uz
+Киносемья.uz | Киносемья.uz
+Киносерия.uz | Киносерия.uz
+Кинохит HD.uz | Кинохит HD.uz
+Кинохит.uz | Кинохит.uz
+Кухня HD.uz | Кухня HD.uz
+Кухня ТВ.uz | Кухня ТВ.uz
+Ля-Минор ТВ.uz | Ля-Минор ТВ.uz
+Мама.uz | Мама.uz
+Матч! Планета.uz | Матч! Планета.uz
+Мир 24.uz | Мир 24.uz
+Мир.uz | Мир.uz
+Моя Планета HD.uz | Моя Планета HD.uz
+Моя планета.uz | Моя планета.uz
+Моя стихия.uz | Моя стихия.uz
+Мужское кино HD.uz | Мужское кино HD.uz
+Мужское кино.uz | Мужское кино.uz
+Муз ТВ.uz | Муз ТВ.uz
+Мульт HD.uz | Мульт HD.uz
+Мульт.uz | Мульт.uz
+Мультиландия.uz | Мультиландия.uz
+НТВ Мир.uz | НТВ Мир.uz
+Наука.uz | Наука.uz
+Наша Сибирь HD.uz | Наша Сибирь HD.uz
+Наше новое кино.uz | Наше новое кино.uz
+Охота и рыбалка.uz | Охота и рыбалка.uz
+Охотник и рыболов HD.uz | Охотник и рыболов HD.uz
+Первый канал. Всемирная Сеть.uz | Первый канал. Всемирная Сеть.uz
+Первый космический HD.uz | Первый космический HD.uz
+Приключения HD.uz | Приключения HD.uz
+Ретро.uz | Ретро.uz
+Родное кино.uz | Родное кино.uz
+Россия 1.uz | Россия 1.uz
+Россия 24.uz | Россия 24.uz
+Россия К.uz | Россия К.uz
+Рыжий.uz | Рыжий.uz
+Сарафан.uz | Сарафан.uz
+Смайлик.uz | Смайлик.uz
+Т24.uz | Т24.uz
+ТНВ Планета.uz | ТНВ Планета.uz
+Тайны галактики.uz | Тайны галактики.uz
+Точка Отрыва.uz | Точка Отрыва.uz
+Уникум.uz | Уникум.uz
+Усадьба.uz | Усадьба.uz
