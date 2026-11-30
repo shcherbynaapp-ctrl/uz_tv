@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:59:58Z",
+ "generated": "2026-11-30T12:23:00Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -69,11 +69,9 @@
    "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4887
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "BIZCinema.uz",
@@ -91,11 +89,9 @@
    "url": "https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4904
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "BIZMusic.uz",
@@ -113,11 +109,9 @@
    "url": "https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4885
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "BIZTV.uz",
@@ -135,11 +129,9 @@
    "url": "https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4882
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Bolajon.uz",
@@ -147,11 +139,9 @@
    "url": "https://stream8.cinerama.uz/1007/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4590
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "CheksizTV.uz",
@@ -169,11 +159,9 @@
    "url": "https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4871
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Dunyoboylab.uz",
@@ -181,11 +169,9 @@
    "url": "https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4878
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "FargonaMTRK.uz",
@@ -193,11 +179,9 @@
    "url": "https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4866
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "FTV.uz",
@@ -205,11 +189,9 @@
    "url": "https://stream8.cinerama.uz/1018/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4874
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "FutbolTV.uz",
@@ -221,7 +203,7 @@
    "kind": "hls",
    "height": null,
    "error": null,
-   "ms": 3888
+   "ms": 4528
   },
   {
    "channel": "Kinoteatr.uz",
@@ -229,11 +211,9 @@
    "url": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4912
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Madaniyatvamarifat.uz",
@@ -241,11 +221,9 @@
    "url": "https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4879
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Mahalla.uz",
@@ -253,11 +231,9 @@
    "url": "https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4878
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "MakonTV.uz",
@@ -265,11 +241,9 @@
    "url": "https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4587
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Milliy.uz",
@@ -277,11 +251,9 @@
    "url": "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4880
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Milliy.uz",
@@ -309,11 +281,9 @@
    "url": "https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4863
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "MY5.uz",
@@ -321,11 +291,9 @@
    "url": "https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4880
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "MY5.uz",
@@ -337,7 +305,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 3100
+   "ms": 3479
   },
   {
    "channel": "Navo.uz",
@@ -345,11 +313,9 @@
    "url": "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4875
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "NavoiyMTRK.uz",
@@ -357,11 +323,9 @@
    "url": "https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4607
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "NurafshonTV.uz",
@@ -369,11 +333,9 @@
    "url": "https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4878
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Ozbekiston.uz",
@@ -381,11 +343,9 @@
    "url": "https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4879
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Ozbekiston24.uz",
@@ -393,11 +353,9 @@
    "url": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4881
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "OzbekistonTarixi.uz",
@@ -405,11 +363,9 @@
    "url": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4864
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Qaraqalpaqstan.uz",
@@ -417,11 +373,9 @@
    "url": "https://stream8.cinerama.uz/1467/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4907
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "RenessansTV.uz",
@@ -429,11 +383,9 @@
    "url": "https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4868
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "SevimliTV.uz",
@@ -441,11 +393,9 @@
    "url": "https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4864
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Sport.uz",
@@ -453,11 +403,9 @@
    "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4861
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "TaraqqiyotTV.uz",
@@ -465,11 +413,9 @@
    "url": "https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4867
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Toshkent.uz",
@@ -477,11 +423,9 @@
    "url": "https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4907
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "UzReportTV.uz",
@@ -489,11 +433,9 @@
    "url": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4874
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "Yoshlar.uz",
@@ -501,11 +443,9 @@
    "url": "https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4873
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "ZorTV.uz",
@@ -513,11 +453,9 @@
    "url": "https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4577
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "AndijonMTRK.uz",
@@ -525,11 +463,9 @@
    "url": "https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8",
    "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
    "iptv_org": false,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4583
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "BuxoroMTRK.uz",
@@ -537,11 +473,9 @@
    "url": "https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8",
    "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
    "iptv_org": false,
-   "ok": true,
-   "kind": "hls",
-   "height": 1080,
-   "error": null,
-   "ms": 4871
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   }
  ]
 }
