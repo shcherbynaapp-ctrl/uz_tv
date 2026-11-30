@@ -64,7 +64,8 @@ object StreamChecker {
         val conn = (URL(stream.url).openConnection() as java.net.HttpURLConnection).apply {
             connectTimeout = timeoutMs
             readTimeout = timeoutMs
-            setRequestProperty("User-Agent", Http.DEFAULT_USER_AGENT)
+            // З мобільним User-Agent YouTube перенаправляє на m.youtube.com з іншою розміткою.
+            setRequestProperty("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36")
             setRequestProperty("Accept-Language", "en")
             // Без цього в Європі YouTube перенаправляє на сторінку згоди з cookies.
             setRequestProperty("Cookie", "SOCS=CAI; CONSENT=YES+1")
@@ -72,7 +73,7 @@ object StreamChecker {
         try {
             if (conn.responseCode !in 200..299) false
             else conn.inputStream.bufferedReader().use { r ->
-                val buf = CharArray(1 shl 20)
+                val buf = CharArray(3 shl 20)
                 var n = 0
                 while (n < buf.size) { val k = r.read(buf, n, buf.size - n); if (k <= 0) break; n += k }
                 val html = String(buf, 0, n)
