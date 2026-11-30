@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:23:00Z",
+ "generated": "2026-11-30T12:41:20Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -60,6 +60,76 @@
    "source": "Free-TV/IPTV/playlist.m3u8",
    "entries": 2181,
    "new_streams": 0
+  },
+  {
+   "source": "ql-fa/A/streams/uz.m3u",
+   "entries": 8,
+   "new_streams": 7
+  },
+  {
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "entries": 16,
+   "new_streams": 14
+  },
+  {
+   "source": "iptv-o114/iptv/streams/uz.m3u",
+   "entries": 16,
+   "new_streams": 1
+  },
+  {
+   "source": "mnbz-sol/iptv-org/streams/uz.m3u",
+   "entries": 37,
+   "new_streams": 0
+  },
+  {
+   "source": "weihaoxie/iptv/streams/uz.m3u",
+   "entries": 36,
+   "new_streams": 0
+  },
+  {
+   "source": "mcx/iptv/streams/uz.m3u",
+   "entries": 36,
+   "new_streams": 0
+  },
+  {
+   "source": "konanda-sg/iptv_/streams/uz.m3u",
+   "entries": 36,
+   "new_streams": 0
+  },
+  {
+   "source": "spookyhost1/yarr-stremio/src/iptv/m3u-sources/uz.m3u",
+   "entries": 36,
+   "new_streams": 0
+  },
+  {
+   "source": "thunderbird-esq/mermaid-lane/web/iptv_streams/uz.m3u",
+   "entries": 36,
+   "new_streams": 0
+  },
+  {
+   "source": "xroot/Public/PyIPTV/data - Copie/uz.m3u",
+   "entries": 37,
+   "new_streams": 0
+  },
+  {
+   "source": "YueZhiFengMing/iptv_33333/work/iptv-org.iptv/countries/uz.m3u",
+   "entries": 33,
+   "new_streams": 0
+  },
+  {
+   "source": "IMAN-Py/open-tv-atlas/playlists/uzb/all.m3u",
+   "entries": 38,
+   "new_streams": 0
+  },
+  {
+   "source": "AdeelWajid/iptv_validated_list/playlists/countries/uz.m3u",
+   "entries": 32,
+   "new_streams": 0
+  },
+  {
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "entries": 777,
+   "new_streams": 3
   }
  ],
  "streams": [
@@ -94,6 +164,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "BIZCinema.uz",
+   "name": "BIZ Cinema",
+   "url": "https://st.biztv.uz/hls/c_hi/index.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
    "channel": "BIZMusic.uz",
    "name": "BIZ Music",
    "url": "https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
@@ -112,6 +191,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "BIZMusic.uz",
+   "name": "BIZ Music",
+   "url": "https://st.biztv.uz/hls/m_hi/index.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "channel": "BIZTV.uz",
@@ -134,6 +222,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "BIZTV.uz",
+   "name": "BIZ TV",
+   "url": "https://st.biztv.uz/hls/stream_hi/index.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
    "channel": "Bolajon.uz",
    "name": "Bolajon",
    "url": "https://stream8.cinerama.uz/1007/playlist.m3u8",
@@ -142,6 +239,25 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Bolajon.uz",
+   "name": "Bolajon",
+   "url": "http://st5.allplay.uz/iptv/58/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "Bolajon.uz",
+   "name": "Bolajon",
+   "url": "https://st1-allplay-uz.b-cdn.net/3/iptv-58/index.m3u8",
+   "source": "iptv-o114/iptv/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "CheksizTV.uz",
@@ -174,6 +290,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "Dunyoboylab.uz",
+   "name": "Dunyo bo'ylab",
+   "url": "http://st5.allplay.uz/iptv/61/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "FargonaMTRK.uz",
    "name": "Farg'ona MTRK",
    "url": "https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8",
@@ -203,7 +328,7 @@
    "kind": "hls",
    "height": null,
    "error": null,
-   "ms": 4528
+   "ms": 3806
   },
   {
    "channel": "Kinoteatr.uz",
@@ -216,6 +341,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "http://st5.allplay.uz/iptv/96/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "Madaniyatvamarifat.uz",
    "name": "Madaniyat va ma'rifat",
    "url": "https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8",
@@ -226,6 +360,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "Madaniyatvamarifat.uz",
+   "name": "Madaniyat va ma'rifat",
+   "url": "http://st5.allplay.uz/iptv/60/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "Mahalla.uz",
    "name": "Mahalla",
    "url": "https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8",
@@ -234,6 +377,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Mahalla.uz",
+   "name": "Mahalla",
+   "url": "http://st5.allplay.uz/iptv/59/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "MakonTV.uz",
@@ -305,7 +457,16 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 3479
+   "ms": 3378
+  },
+  {
+   "channel": "MY5.uz",
+   "name": "MY5",
+   "url": "http://st5.allplay.uz/iptv/99/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "Navo.uz",
@@ -316,6 +477,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Navo.uz",
+   "name": "Navo",
+   "url": "http://st5.allplay.uz/iptv/54/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "NavoiyMTRK.uz",
@@ -348,6 +518,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "Ozbekiston.uz",
+   "name": "O'zbekiston",
+   "url": "http://st5.allplay.uz/iptv/50/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "Ozbekiston24.uz",
    "name": "O'zbekiston 24",
    "url": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
@@ -356,6 +535,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Ozbekiston24.uz",
+   "name": "O'zbekiston 24",
+   "url": "http://st5.allplay.uz/iptv/62/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "OzbekistonTarixi.uz",
@@ -418,6 +606,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "TaraqqiyotTV.uz",
+   "name": "Taraqqiyot TV",
+   "url": "http://st5.allplay.uz/iptv/95/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "Toshkent.uz",
    "name": "Toshkent",
    "url": "https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8",
@@ -426,6 +623,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Toshkent.uz",
+   "name": "Toshkent",
+   "url": "http://st5.allplay.uz/iptv/52/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "UzReportTV.uz",
@@ -448,6 +654,15 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
+   "channel": "Yoshlar.uz",
+   "name": "Yoshlar",
+   "url": "http://st5.allplay.uz/iptv/51/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "ZorTV.uz",
    "name": "Zo'r TV",
    "url": "https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8",
@@ -456,6 +671,15 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "ZorTV.uz",
+   "name": "Zo'r TV",
+   "url": "http://st5.allplay.uz/iptv/81/tracks-v3a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "AndijonMTRK.uz",
@@ -476,6 +700,82 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "AzonTV.uz",
+   "name": "Azon TV",
+   "url": "https://ythls.onrender.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "AzonTV.uz",
+   "name": "Azon TV",
+   "url": "https://ythls.armelin.one/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "NevoMusic.uz",
+   "name": "NevoMusic",
+   "url": "https://ythls.onrender.com/channel/UCkaUg9b9LplVoJdx1JwwyOg.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "RizaNovaTV.uz",
+   "name": "RizaNova TV",
+   "url": "https://ythls.onrender.com/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "RizaNovaTV.uz",
+   "name": "RizaNova TV",
+   "url": "https://ythls.armelin.one/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "YangiKulguTV.uz",
+   "name": "YangiKulgu TV",
+   "url": "https://ythls.onrender.com/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "YangiKulguTV.uz",
+   "name": "YangiKulgu TV",
+   "url": "https://ythls.armelin.one/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "8TV.uz",
+   "name": "8TV",
+   "url": "http://st5.allplay.uz/iptv/56/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   }
  ]
 }
