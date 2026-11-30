@@ -1,0 +1,19 @@
+Оновлено: 2026-11-30 11:59 UTC
+Каналів з програмою: 10 з 72, передач: 462
+
+Bolajon.uz: 67 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Dunyoboylab.uz: 2 (https://iptvx.one/epg/epg_noarch.xml.gz)
+FTV.uz: 44 (https://iptvx.one/epg/epg_noarch.xml.gz)
+FutbolTV.uz: 72 (http://epg.it999.ru/epg.xml.gz)
+Kinoteatr.uz: 47 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Navo.uz: 21 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Ozbekiston.uz: 2 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Ozbekiston24.uz: 52 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Sport.uz: 69 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Toshkent.uz: 86 (https://iptvx.one/epg/epg_noarch.xml.gz)
+
+Джерела:
+https://iptvx.one/epg/epg_noarch.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 44), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 2), Ozbekiston24.uz (Ozbekiston 24 [UZ], 52), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
+http://epg.it999.ru/epg.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 72)
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz: каналів 0: 
+https://iptv-epg.org/files/epg-uz.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
