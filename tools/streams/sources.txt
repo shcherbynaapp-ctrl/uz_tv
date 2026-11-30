@@ -1,0 +1,15 @@
+# Публічні плейлисти, з яких збираємо додаткові потоки узбецьких каналів.
+# Формат: <власник/репозиторій> <шлях у репозиторії> [| фільтр group-title]. Перший рядок (iptv-org) додаток
+# уже читає сам, тож його потоки йдуть лише в uz-all.m3u, а в uz-extra.m3u потрапляє тільки те, чого в iptv-org немає.
+iptv-org/iptv streams/uz.m3u
+kilirushi/iptv uz.m3u
+gpucc/iptv_nexus iptv/streams/uz.m3u
+mooritexxx/IPTV-Channels streams/uz.m3u
+NewtonAdhikari/Nexotv channel list/sources/uz.m3u
+nexonic-technologies/nexonic-iptv playlists/countries/uz.m3u
+0uand/iptv-mundial countries/uz.m3u
+IMAN-Py/open-tv-atlas playlists/uzb/general.m3u
+aria-tv/aria stable/uzbekistan.m3u
+aria-tv/aria aria+/uzbekistan.m3u
+iprd-org/iprd streams/uz/uz.m3u
+Free-TV/IPTV playlist.m3u8 | uzbek

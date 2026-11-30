@@ -1,0 +1,56 @@
+name: Зібрати APK
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths-ignore:
+      - "playlists/**"
+      - "epg/**"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Збірка
+        run: |
+          chmod +x gradlew
+          EFIR_BUILD=${{ github.run_number }} ./gradlew --no-daemon assembleRelease
+
+      - name: Перейменувати APK
+        run: cp app/build/outputs/apk/release/app-release.apk EfirUZ-${{ github.run_number }}.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EfirUZ-apk
+          path: EfirUZ-${{ github.run_number }}.apk
+
+      # Додаток перевіряє оновлення за останнім релізом (тег build-N, N = versionCode).
+      - name: Опублікувати реліз з APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Efir UZ, збірка ${{ github.run_number }}
+          body: |
+            Yangi versiya: kanallar, dastur va pleyer yaxshilandi. / Новая версия: улучшены каналы, программа и плеер.
+
+            Завантажте файл EfirUZ-${{ github.run_number }}.apk нижче і відкрийте його на телефоні чи телевізорі.
+          files: EfirUZ-${{ github.run_number }}.apk
+          make_latest: true

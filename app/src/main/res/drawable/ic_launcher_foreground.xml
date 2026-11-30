@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Знак «Efir UZ»: екран кольорів прапора Узбекистану (блакитний і зелений) з кнопкою відтворення. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Антена -->
+    <path
+        android:pathData="M45,29 L54,36 L63,29"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Верхня (блакитна) половина екрана -->
+    <path
+        android:fillColor="#FF0099B5"
+        android:pathData="M40,37 L68,37 A10,10 0 0 1 78,47 L78,56 L30,56 L30,47 A10,10 0 0 1 40,37 Z" />
+    <!-- Нижня (зелена) половина -->
+    <path
+        android:fillColor="#FF1EB53A"
+        android:pathData="M30,56 L78,56 L78,65 A10,10 0 0 1 68,75 L40,75 A10,10 0 0 1 30,65 Z" />
+    <!-- Кнопка відтворення -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M49,47.5 Q49,45.2 51,46.3 L62.5,53.2 Q64.4,54.4 62.5,55.6 L51,62.5 Q49,63.6 49,61.3 Z" />
+</vector>

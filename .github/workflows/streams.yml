@@ -1,0 +1,42 @@
+name: Оновити плейлисти потоків
+
+on:
+  push:
+    paths:
+      - "tools/streams/**"
+      - ".github/workflows/streams.yml"
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Зібрати і перевірити потоки
+        run: python3 tools/streams/build.py --out playlists
+
+      # Коміт від GITHUB_TOKEN не запускає інші workflow, тож APK через це не перезбирається.
+      - name: Зберегти плейлисти в репозиторій
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add playlists/
+          if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
+          git commit -m "Оновити плейлисти потоків"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

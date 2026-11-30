@@ -1,0 +1,6 @@
+# Публічні файли телепрограми (XMLTV, .xml або .xml.gz), з яких беремо узбецькі канали.
+# Недоступне джерело просто пропускається. Для кожного каналу лишається джерело з найбільшим розкладом.
+https://iptvx.one/epg/epg_noarch.xml.gz
+http://epg.it999.ru/epg.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
+https://iptv-epg.org/files/epg-uz.xml.gz
