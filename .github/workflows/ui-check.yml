@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ui-check
@@ -63,3 +63,17 @@ jobs:
         with:
           name: ui-screens
           path: ui-out/
+
+      # Тимчасово: скріншоти в гілку, з якої запущено перевірку (папка ci-screens), щоб їх можна було переглянути.
+      - name: Скріншоти в репозиторій
+        if: always() && startsWith(github.ref_name, 'claude/')
+        run: |
+          pip install -q pillow
+          rm -rf ci-screens
+          python3 tools/ui/publish.py ui-out ci-screens
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add ci-screens
+          git commit -m "Скріншоти перевірки на емуляторі" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

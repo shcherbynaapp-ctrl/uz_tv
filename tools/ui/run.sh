@@ -3,7 +3,7 @@
 set -x
 OUT=ui-out
 mkdir -p $OUT
-shot() { sleep "${2:-4}"; adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1; adb exec-out screencap -p > "$OUT/$1.png"; adb logcat -d -b crash > "$OUT/crash.txt"; }
+shot() { sleep "${2:-4}"; adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/$1.xml" >/dev/null 2>&1; adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1; adb exec-out screencap -p > "$OUT/$1.png"; adb logcat -d -b crash > "$OUT/crash.txt"; }
 tap() { python3 tools/ui/tap.py "$1"; }
 adb install -r EfirUZ.apk
 adb shell pm grant uz.efir.tv android.permission.POST_NOTIFICATIONS || true
@@ -24,7 +24,7 @@ adb shell input swipe 540 1800 540 500 400; shot 10-more-scroll 3
 tap "Bosh sahifa"; shot 11-home-again 4
 tap "Teledastur"; shot 12-guide 8
 adb shell input keyevent KEYCODE_BACK; sleep 3
-tap "Yoshlar"; shot 13-player 20
+tap "Kanallar"; sleep 3; adb shell input tap 540 900; shot 13-player 20
 adb shell input swipe 540 1800 540 1100 300; sleep 1; adb shell input tap 540 1300; shot 14-programme-sheet 3
 adb shell input keyevent KEYCODE_BACK; sleep 2
 adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; shot 15-fullscreen 8
@@ -35,6 +35,7 @@ adb shell input keyevent KEYCODE_BACK; shot 18-back-home 4
 adb shell wm size 2560x1600; adb shell wm density 320; shot 19-tablet 8
 tap "Kanallar"; shot 20-tablet-channels 4
 adb shell wm size reset; adb shell wm density reset; sleep 3
+adb shell input keyevent KEYCODE_BACK; sleep 1; adb shell am start -n uz.efir.tv/.ui.MainActivity; sleep 4
 # Перемикання на російську: додаток перезапускається.
 tap "Yana"; sleep 2; tap "Русский"; sleep 3
 adb shell am start -n uz.efir.tv/.ui.MainActivity
