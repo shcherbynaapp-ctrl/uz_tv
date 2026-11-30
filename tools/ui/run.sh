@@ -42,6 +42,8 @@ adb shell am start -n uz.efir.tv/.ui.MainActivity
 shot 21-ru-home 25
 tap "Каналы"; shot 22-ru-channels 5
 tap "Ещё"; shot 23-ru-more 4
+# Тексти екранів у лог job-а (щоб переглянути без завантаження артефакту).
+for f in $OUT/*.xml; do echo "=== $f"; grep -o 'text="[^"]*"' "$f" | sed 's/text="//;s/"$//' | grep . | head -60; done
 adb logcat -d | grep -E "Efir|uz.efir|AndroidRuntime" | tail -300 > $OUT/app-log.txt
 adb logcat -d -b crash > $OUT/crash.txt
 exit 0
