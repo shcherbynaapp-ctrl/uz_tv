@@ -1,10 +1,12 @@
 #EXTM3U
-# Згенеровано tools/streams/build.py 2026-11-30 12:49 UTC
+# Згенеровано tools/streams/build.py 2026-11-30 13:03 UTC
 
 #EXTINF:-1 tvg-id="AndijonMTRK.uz@SD" tvg-logo="https://i.imgur.com/EGPAvom.jpeg" group-title="general",Andijon MTRK (576i) [Geo-blocked]
 https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Aqlvoy.uz@SD" tvg-logo="https://i.imgur.com/ekF5cAi.png" group-title="kids",Aqlvoy (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="AzonTV.uz@SD" tvg-logo="https://i.imgur.com/x8TST9h.png" group-title="religious",Azon TV [YouTube]
+https://www.youtube.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ/live
 #EXTINF:-1 tvg-id="BIZCinema.uz@SD" tvg-logo="https://biztv.uz/static/media/biz-cinema.286b83dc.png" group-title="movies",BIZ Cinema (1080p) [Geo-blocked]
 https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
 #EXTINF:-1 tvg-id="BIZCinema.uz@SD" tvg-logo="https://biztv.uz/static/media/biz-cinema.286b83dc.png" group-title="movies",BIZ Cinema (1080p) [Geo-blocked]
@@ -34,6 +36,8 @@ https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FTV.uz@SD" tvg-logo="https://i.imgur.com/7lpISyN.jpg" group-title="music",FTV (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1018/playlist.m3u8
 #EXTINF:-1 tvg-id="FutbolTV.uz@HD" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" group-title="sports",Futbol TV (1080p)
+https://stream3.cinerama.uz/1010/video.m3u8
+#EXTINF:-1 tvg-id="FutbolTV.uz@HD" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" group-title="sports",Futbol TV (1080p)
 http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="movies",Kinoteatr (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
@@ -53,6 +57,8 @@ https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
 https://st.my5.media/hls/hd/index.m3u8
 #EXTINF:-1 tvg-id="MY5.uz@SD" tvg-logo="https://i.imgur.com/bjlzu5k.png" group-title="entertainment",MY5 (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="general",Navo [YouTube]
+https://www.youtube.com/channel/UCJulUprbsYQg5oDfmAnAtwg/live
 #EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="general",Navo (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="NavoiyMTRK.uz@SD" tvg-logo="https://i.imgur.com/qa4VlYh.png" group-title="general",Navoiy MTRK (576i) [Geo-blocked]
@@ -61,6 +67,8 @@ https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Ozbekiston.uz@SD" tvg-logo="https://i.imgur.com/QUIIhTD.png" group-title="general",O'zbekiston (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Ozbekiston24.uz@SD" tvg-logo="https://i.imgur.com/VRFhKbw.png" group-title="news",O'zbekiston 24 [YouTube]
+https://www.youtube.com/channel/UCX0RHYhfnjGXSI2qkEr7Wgw/live
 #EXTINF:-1 tvg-id="Ozbekiston24.uz@SD" tvg-logo="https://i.imgur.com/VRFhKbw.png" group-title="news",O'zbekiston 24 (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="OzbekistonTarixi.uz@SD" tvg-logo="https://i.imgur.com/iTTd3Ir.png" group-title="documentary",O'zbekiston Tarixi (1080p) [Geo-blocked]
@@ -69,6 +77,8 @@ https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1467/playlist.m3u8
 #EXTINF:-1 tvg-id="RenessansTV.uz@SD" tvg-logo="https://i.imgur.com/cVlcqCX.png" group-title="general",Renessans TV (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="RizaNovaTV.uz@SD" tvg-logo="https://i.ibb.co/nmvvbWm/Logo-3.png" group-title="entertainment",RizaNova TV [YouTube]
+https://www.youtube.com/channel/UCDPnSqLmYqHadD6VkrRiarg/live
 #EXTINF:-1 tvg-id="SevimliTV.uz@SD" tvg-logo="https://i.imgur.com/iMwzRlr.png" group-title="family",Sevimli TV (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.uz@SD" tvg-logo="https://i.imgur.com/2WJE9CM.png" group-title="sports",Sport (1080p) [Geo-blocked]
@@ -79,7 +89,11 @@ https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="UzReportTV.uz@SD" tvg-logo="https://i.imgur.com/Bch2RHc.jpg" group-title="news",UzReport TV (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="YangiKulguTV.uz@SD" tvg-logo="https://i.ibb.co/FbRG58b/channels4-profile.jpg" group-title="comedy",YangiKulgu TV [YouTube]
+https://www.youtube.com/channel/UC9OpmkDt-iR0sNAL29_zPJw/live
 #EXTINF:-1 tvg-id="Yoshlar.uz@SD" tvg-logo="https://i.imgur.com/s4xfUSx.png" group-title="general",Yoshlar (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="ZorTV.uz@SD" tvg-logo="https://i.imgur.com/NuzyhVM.png" group-title="entertainment;music",Zo'r TV [YouTube]
+https://www.youtube.com/channel/UCisKdSbTsPt16yGuN4iNgrA/live
 #EXTINF:-1 tvg-id="ZorTV.uz@SD" tvg-logo="https://i.imgur.com/NuzyhVM.png" group-title="entertainment;music",Zo'r TV (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8

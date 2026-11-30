@@ -1,10 +1,15 @@
 {
- "generated": "2026-11-30T12:49:12Z",
+ "generated": "2026-11-30T13:03:17Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
    "entries": 38,
    "new_streams": 38
+  },
+  {
+   "source": "local/manual.m3u",
+   "entries": 7,
+   "new_streams": 7
   },
   {
    "source": "kilirushi/iptv/uz.m3u",
@@ -328,7 +333,19 @@
    "kind": "hls",
    "height": null,
    "error": null,
-   "ms": 2918
+   "ms": 5630
+  },
+  {
+   "channel": "FutbolTV.uz",
+   "name": "Futbol TV",
+   "url": "https://stream3.cinerama.uz/1010/video.m3u8",
+   "source": "local/manual.m3u",
+   "iptv_org": false,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 7998
   },
   {
    "channel": "Kinoteatr.uz",
@@ -457,7 +474,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 2159
+   "ms": 1957
   },
   {
    "channel": "MY5.uz",
@@ -477,6 +494,13 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Navo.uz",
+   "name": "Navo",
+   "url": "https://www.youtube.com/channel/UCJulUprbsYQg5oDfmAnAtwg/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
   },
   {
    "channel": "Navo.uz",
@@ -535,6 +559,13 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Ozbekiston24.uz",
+   "name": "O'zbekiston 24",
+   "url": "https://www.youtube.com/channel/UCX0RHYhfnjGXSI2qkEr7Wgw/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
   },
   {
    "channel": "Ozbekiston24.uz",
@@ -675,8 +706,93 @@
   {
    "channel": "ZorTV.uz",
    "name": "Zo'r TV",
+   "url": "https://www.youtube.com/channel/UCisKdSbTsPt16yGuN4iNgrA/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
+  },
+  {
+   "channel": "ZorTV.uz",
+   "name": "Zo'r TV",
    "url": "http://st5.allplay.uz/iptv/81/tracks-v3a1/mono.m3u8",
    "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "YangiKulguTV.uz",
+   "name": "YangiKulgu TV",
+   "url": "https://www.youtube.com/channel/UC9OpmkDt-iR0sNAL29_zPJw/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
+  },
+  {
+   "channel": "YangiKulguTV.uz",
+   "name": "YangiKulgu TV",
+   "url": "https://ythls.onrender.com/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "YangiKulguTV.uz",
+   "name": "YangiKulgu TV",
+   "url": "https://ythls.armelin.one/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "RizaNovaTV.uz",
+   "name": "RizaNova TV",
+   "url": "https://www.youtube.com/channel/UCDPnSqLmYqHadD6VkrRiarg/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
+  },
+  {
+   "channel": "RizaNovaTV.uz",
+   "name": "RizaNova TV",
+   "url": "https://ythls.onrender.com/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "RizaNovaTV.uz",
+   "name": "RizaNova TV",
+   "url": "https://ythls.armelin.one/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "channel": "AzonTV.uz",
+   "name": "Azon TV",
+   "url": "https://www.youtube.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ/live",
+   "source": "local/manual.m3u",
+   "iptv_org": false
+  },
+  {
+   "channel": "AzonTV.uz",
+   "name": "Azon TV",
+   "url": "https://ythls.onrender.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
+   "source": "ql-fa/A/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "AzonTV.uz",
+   "name": "Azon TV",
+   "url": "https://ythls.armelin.one/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
+   "source": "kilirushi/iptv/us_ythls.m3u",
    "iptv_org": false,
    "ok": false,
    "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
@@ -702,25 +818,6 @@
    "error": "геоблок (заглушка /blocked/)"
   },
   {
-   "channel": "AzonTV.uz",
-   "name": "Azon TV",
-   "url": "https://ythls.onrender.com/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
-   "source": "ql-fa/A/streams/uz.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "http": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "channel": "AzonTV.uz",
-   "name": "Azon TV",
-   "url": "https://ythls.armelin.one/channel/UCneJYS2Xf_a2a1ealwZb7mQ.m3u8",
-   "source": "kilirushi/iptv/us_ythls.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
    "channel": "NevoMusic.uz",
    "name": "NevoMusic",
    "url": "https://ythls.onrender.com/channel/UCkaUg9b9LplVoJdx1JwwyOg.m3u8",
@@ -729,44 +826,6 @@
    "ok": false,
    "http": 404,
    "error": "HTTP 404"
-  },
-  {
-   "channel": "RizaNovaTV.uz",
-   "name": "RizaNova TV",
-   "url": "https://ythls.onrender.com/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
-   "source": "ql-fa/A/streams/uz.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "http": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "channel": "RizaNovaTV.uz",
-   "name": "RizaNova TV",
-   "url": "https://ythls.armelin.one/channel/UCDPnSqLmYqHadD6VkrRiarg.m3u8",
-   "source": "kilirushi/iptv/us_ythls.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "channel": "YangiKulguTV.uz",
-   "name": "YangiKulgu TV",
-   "url": "https://ythls.onrender.com/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
-   "source": "ql-fa/A/streams/uz.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "http": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "channel": "YangiKulguTV.uz",
-   "name": "YangiKulgu TV",
-   "url": "https://ythls.armelin.one/channel/UC9OpmkDt-iR0sNAL29_zPJw.m3u8",
-   "source": "kilirushi/iptv/us_ythls.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "channel": "8TV.uz",
