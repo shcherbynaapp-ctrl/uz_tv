@@ -1,0 +1,547 @@
+{
+ "generated": "2026-11-30T11:59:58Z",
+ "sources": [
+  {
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "entries": 38,
+   "new_streams": 38
+  },
+  {
+   "source": "kilirushi/iptv/uz.m3u",
+   "entries": 38,
+   "new_streams": 0
+  },
+  {
+   "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
+   "entries": 37,
+   "new_streams": 3
+  },
+  {
+   "source": "mooritexxx/IPTV-Channels/streams/uz.m3u",
+   "entries": 38,
+   "new_streams": 0
+  },
+  {
+   "source": "NewtonAdhikari/Nexotv/channel list/sources/uz.m3u",
+   "entries": 23,
+   "new_streams": 0
+  },
+  {
+   "source": "nexonic-technologies/nexonic-iptv/playlists/countries/uz.m3u",
+   "entries": 29,
+   "new_streams": 0
+  },
+  {
+   "source": "0uand/iptv-mundial/countries/uz.m3u",
+   "entries": 38,
+   "new_streams": 0
+  },
+  {
+   "source": "IMAN-Py/open-tv-atlas/playlists/uzb/general.m3u",
+   "entries": 15,
+   "new_streams": 0
+  },
+  {
+   "source": "aria-tv/aria/stable/uzbekistan.m3u",
+   "entries": 1,
+   "new_streams": 0
+  },
+  {
+   "source": "aria-tv/aria/aria+/uzbekistan.m3u",
+   "entries": 1,
+   "new_streams": 0
+  },
+  {
+   "source": "iprd-org/iprd/streams/uz/uz.m3u",
+   "entries": 1,
+   "new_streams": 0
+  },
+  {
+   "source": "Free-TV/IPTV/playlist.m3u8",
+   "entries": 2181,
+   "new_streams": 0
+  }
+ ],
+ "streams": [
+  {
+   "channel": "Aqlvoy.uz",
+   "name": "Aqlvoy",
+   "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4887
+  },
+  {
+   "channel": "BIZCinema.uz",
+   "name": "BIZ Cinema",
+   "url": "https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
+  },
+  {
+   "channel": "BIZCinema.uz",
+   "name": "BIZ Cinema",
+   "url": "https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4904
+  },
+  {
+   "channel": "BIZMusic.uz",
+   "name": "BIZ Music",
+   "url": "https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
+  },
+  {
+   "channel": "BIZMusic.uz",
+   "name": "BIZ Music",
+   "url": "https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4885
+  },
+  {
+   "channel": "BIZTV.uz",
+   "name": "BIZ TV",
+   "url": "https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
+  },
+  {
+   "channel": "BIZTV.uz",
+   "name": "BIZ TV",
+   "url": "https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4882
+  },
+  {
+   "channel": "Bolajon.uz",
+   "name": "Bolajon",
+   "url": "https://stream8.cinerama.uz/1007/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4590
+  },
+  {
+   "channel": "CheksizTV.uz",
+   "name": "Cheksiz TV",
+   "url": "https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
+  },
+  {
+   "channel": "DasturxonTV.uz",
+   "name": "Dasturxon TV",
+   "url": "https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4871
+  },
+  {
+   "channel": "Dunyoboylab.uz",
+   "name": "Dunyo bo'ylab",
+   "url": "https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4878
+  },
+  {
+   "channel": "FargonaMTRK.uz",
+   "name": "Farg'ona MTRK",
+   "url": "https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4866
+  },
+  {
+   "channel": "FTV.uz",
+   "name": "FTV",
+   "url": "https://stream8.cinerama.uz/1018/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4874
+  },
+  {
+   "channel": "FutbolTV.uz",
+   "name": "Futbol TV",
+   "url": "http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": null,
+   "error": null,
+   "ms": 3888
+  },
+  {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4912
+  },
+  {
+   "channel": "Madaniyatvamarifat.uz",
+   "name": "Madaniyat va ma'rifat",
+   "url": "https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4879
+  },
+  {
+   "channel": "Mahalla.uz",
+   "name": "Mahalla",
+   "url": "https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4878
+  },
+  {
+   "channel": "MakonTV.uz",
+   "name": "Makon TV",
+   "url": "https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4587
+  },
+  {
+   "channel": "Milliy.uz",
+   "name": "Milliy",
+   "url": "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4880
+  },
+  {
+   "channel": "Milliy.uz",
+   "name": "Milliy",
+   "url": "http://milliy.tv/hls/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "channel": "MiMiTV.uz",
+   "name": "MiMi TV",
+   "url": "https://fl.biztv.media/MiMiTV_720/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 403,
+   "error": "HTTP 403"
+  },
+  {
+   "channel": "MuzTVUzbekistan.uz",
+   "name": "Muz TV Uzbekistan",
+   "url": "https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4863
+  },
+  {
+   "channel": "MY5.uz",
+   "name": "MY5",
+   "url": "https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4880
+  },
+  {
+   "channel": "MY5.uz",
+   "name": "MY5",
+   "url": "https://st.my5.media/hls/hd/index.m3u8",
+   "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": true,
+   "kind": "hls",
+   "height": 720,
+   "error": null,
+   "ms": 3100
+  },
+  {
+   "channel": "Navo.uz",
+   "name": "Navo",
+   "url": "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4875
+  },
+  {
+   "channel": "NavoiyMTRK.uz",
+   "name": "Navoiy MTRK",
+   "url": "https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4607
+  },
+  {
+   "channel": "NurafshonTV.uz",
+   "name": "Nurafshon TV",
+   "url": "https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4878
+  },
+  {
+   "channel": "Ozbekiston.uz",
+   "name": "O'zbekiston",
+   "url": "https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4879
+  },
+  {
+   "channel": "Ozbekiston24.uz",
+   "name": "O'zbekiston 24",
+   "url": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4881
+  },
+  {
+   "channel": "OzbekistonTarixi.uz",
+   "name": "O'zbekiston Tarixi",
+   "url": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4864
+  },
+  {
+   "channel": "Qaraqalpaqstan.uz",
+   "name": "Qaraqalpaqstan",
+   "url": "https://stream8.cinerama.uz/1467/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4907
+  },
+  {
+   "channel": "RenessansTV.uz",
+   "name": "Renessans TV",
+   "url": "https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4868
+  },
+  {
+   "channel": "SevimliTV.uz",
+   "name": "Sevimli TV",
+   "url": "https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4864
+  },
+  {
+   "channel": "Sport.uz",
+   "name": "Sport",
+   "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4861
+  },
+  {
+   "channel": "TaraqqiyotTV.uz",
+   "name": "Taraqqiyot TV",
+   "url": "https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4867
+  },
+  {
+   "channel": "Toshkent.uz",
+   "name": "Toshkent",
+   "url": "https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4907
+  },
+  {
+   "channel": "UzReportTV.uz",
+   "name": "UzReport TV",
+   "url": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4874
+  },
+  {
+   "channel": "Yoshlar.uz",
+   "name": "Yoshlar",
+   "url": "https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4873
+  },
+  {
+   "channel": "ZorTV.uz",
+   "name": "Zo'r TV",
+   "url": "https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4577
+  },
+  {
+   "channel": "AndijonMTRK.uz",
+   "name": "Andijon MTRK",
+   "url": "https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8",
+   "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4583
+  },
+  {
+   "channel": "BuxoroMTRK.uz",
+   "name": "Buxoro MTRK",
+   "url": "https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8",
+   "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
+   "iptv_org": false,
+   "ok": true,
+   "kind": "hls",
+   "height": 1080,
+   "error": null,
+   "ms": 4871
+  }
+ ]
+}

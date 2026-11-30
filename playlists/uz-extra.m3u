@@ -1,0 +1,9 @@
+#EXTM3U
+# Згенеровано tools/streams/build.py 2026-11-30 11:59 UTC
+
+#EXTINF:-1 tvg-id="AndijonMTRK.uz@SD" tvg-logo="https://i.imgur.com/EGPAvom.jpeg" group-title="general",Andijon MTRK (1080p)
+https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BuxoroMTRK.uz@SD" tvg-logo="https://i.imgur.com/jmxPtC9.png" group-title="general",Buxoro MTRK (1080p)
+https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="MY5.uz@SD" tvg-logo="https://i.imgur.com/bjlzu5k.png" group-title="entertainment",MY5 (720p)
+https://st.my5.media/hls/hd/index.m3u8
