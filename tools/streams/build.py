@@ -250,6 +250,22 @@ def main():
         return any(p.search(cid) for p in patterns)
 
     streams, stats = collect(channels, byname, excluded, lambda u: any(p.search(u) for p in url_patterns))
+
+    # Ретранслятор в Узбекистані (tools/relay): для каналів з дозволом правовласника додаємо його адресу.
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), "relay"))
+    import relay
+    relay_base, relay_ids = relay.load()
+    relay_urls = set()
+    if relay_base:
+        for rid in relay_ids:
+            cid = next((c for c in streams if c.lower() == rid.split("@")[0].lower()), None)
+            if not cid or not streams[cid]:
+                print(f"! ретранслятор: немає потоку для {rid}", file=sys.stderr)
+                continue
+            up = streams[cid][0]
+            url = relay.relay_url(relay_base, cid, up["url"])
+            relay_urls.add(url)
+            streams[cid].insert(0, dict(up, url=url, labels=[], ua=None, ref=None, source="relay", iptv_org=False))
     flat = [(cid, s) for cid, lst in streams.items() for s in lst]
     print(f"Каналів: {len(streams)}, потоків: {len(flat)}", file=sys.stderr)
 
@@ -264,8 +280,8 @@ def main():
 
     def keep(s):
         """У плейлист йде робочий потік або той, що з-за кордону відповідає 403 (ймовірно, геоблок)."""
-        if args.no_check:
-            return True
+        if args.no_check or s["url"] in relay_urls:
+            return True  # адресу ретранслятора лишаємо завжди: перевірка з-за кордону може не збігтися з ним у часі
         r = results[s["url"]]
         return r["ok"] or r.get("http") in (401, 403, 451)
 

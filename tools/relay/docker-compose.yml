@@ -1,0 +1,13 @@
+# Ретранслятор Efir UZ. Запуск: див. README.md у цій папці.
+services:
+  relay:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./hls-cache.conf:/etc/nginx/hls-cache.conf:ro
+      - cache:/var/cache/nginx
+volumes:
+  cache:
