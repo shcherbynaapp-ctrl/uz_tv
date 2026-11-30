@@ -13,3 +13,19 @@ aria-tv/aria stable/uzbekistan.m3u
 aria-tv/aria aria+/uzbekistan.m3u
 iprd-org/iprd streams/uz/uz.m3u
 Free-TV/IPTV playlist.m3u8 | uzbek
+# Старі знімки каталогу iptv-org і збірки, де лишились офіційні потоки (biztv.uz, my5.media, allplay.uz тощо).
+ql-fa/A streams/uz.m3u
+udayshankarv/iptv channels/uz.m3u
+iptv-o114/iptv streams/uz.m3u
+mnbz-sol/iptv-org streams/uz.m3u
+weihaoxie/iptv streams/uz.m3u
+mcx/iptv streams/uz.m3u
+konanda-sg/iptv_ streams/uz.m3u
+spookyhost1/yarr-stremio src/iptv/m3u-sources/uz.m3u
+thunderbird-esq/mermaid-lane web/iptv_streams/uz.m3u
+xroot/Public PyIPTV/data - Copie/uz.m3u
+YueZhiFengMing/iptv_33333 work/iptv-org.iptv/countries/uz.m3u
+IMAN-Py/open-tv-atlas playlists/uzb/all.m3u
+AdeelWajid/iptv_validated_list playlists/countries/uz.m3u
+# Прямі ефіри YouTube (Azon TV, RizaNova, YangiKulgu, NevoMusic): лише записи з узбецьким tvg-id.
+kilirushi/iptv us_ythls.m3u | id-only

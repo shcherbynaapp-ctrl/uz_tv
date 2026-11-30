@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Мови, які Android 13+ показує в налаштуваннях «Мова додатка». -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="uz" />
+    <locale android:name="ru" />
+</locale-config>

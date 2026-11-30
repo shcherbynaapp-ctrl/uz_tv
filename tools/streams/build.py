@@ -105,7 +105,8 @@ def collect(channels, byname, excluded, bad_url):
         # фільтр не дає зіставити за назвою, наприклад, чужий канал «Sport».
         line, _, gfilter = line.partition(" | ")
         repo, path = line.split(" ", 1)
-        grx = re.compile(gfilter, re.I) if gfilter else None
+        id_only = gfilter == "id-only"
+        grx = re.compile(gfilter, re.I) if gfilter and not id_only else None
         url = f"{RAW}/{repo}/HEAD/" + urllib.parse.quote(path)
         try:
             text = fetch(url)
@@ -124,7 +125,7 @@ def collect(channels, byname, excluded, bad_url):
             country = e["attrs"].get("tvg-country", "").upper()
             if grx and not grx.search(e["attrs"].get("group-title", "")):
                 continue
-            if not cid and not tid and country in ("", COUNTRY):
+            if not cid and not tid and not id_only and country in ("", COUNTRY):
                 cid = byname.get(norm(e["title"])) or byname.get(norm(e["attrs"].get("tvg-name", "")))
             if not cid or excluded(cid) or bad_url(e["url"]):
                 continue

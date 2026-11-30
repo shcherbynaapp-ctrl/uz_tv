@@ -3,3 +3,5 @@
 [?&](token|tkn|auth|key|hash)=
 ottiptv\.github\.io
 ott\.blue
+# Рестрими платного сервісу через сторонній сервер.
+gohoski\.fvds\.ru
