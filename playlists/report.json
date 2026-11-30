@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:41:20Z",
+ "generated": "2026-11-30T12:49:12Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -328,7 +328,7 @@
    "kind": "hls",
    "height": null,
    "error": null,
-   "ms": 3806
+   "ms": 2918
   },
   {
    "channel": "Kinoteatr.uz",
@@ -457,7 +457,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 3378
+   "ms": 2159
   },
   {
    "channel": "MY5.uz",
