@@ -1,39 +1,37 @@
-Оновлено: 2026-11-30 12:03 UTC
-Каналів з програмою: 23 з 72, передач: 1007
+Оновлено: 2026-12-01 02:51 UTC
+Каналів з програмою: 21 з 72, передач: 774
 
-Aqlvoy.uz: 24 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Bolajon.uz: 67 (https://iptvx.one/epg/epg_noarch.xml.gz)
-DasturxonTV.uz: 27 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Dunyoboylab.uz: 2 (https://iptvx.one/epg/epg_noarch.xml.gz)
-FTV.uz: 43 (https://iptvx.one/epg/epg_noarch.xml.gz)
-FutbolTV.uz: 72 (http://epg.it999.ru/epg.xml.gz)
-Kinoteatr.uz: 47 (https://iptvx.one/epg/epg_noarch.xml.gz)
-Madaniyatvamarifat.uz: 68 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Aqlvoy.uz: 18 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Bolajon.uz: 53 (https://iptvx.one/epg/epg_noarch.xml.gz)
+DasturxonTV.uz: 21 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+FTV.uz: 33 (https://iptvx.one/epg/epg_noarch.xml.gz)
+FutbolTV.uz: 74 (http://epg.it999.ru/epg.xml.gz)
+Kinoteatr.uz: 38 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Madaniyatvamarifat.uz: 50 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 Mahalla.uz: 2 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Milliy.uz: 38 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Navo.uz: 21 (https://iptvx.one/epg/epg_noarch.xml.gz)
-NurafshonTV.uz: 66 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Ozbekiston.uz: 1 (https://iptvx.one/epg/epg_noarch.xml.gz)
-Ozbekiston24.uz: 112 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-OzbekistonTarixi.uz: 69 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-RenessansTV.uz: 42 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-SevimliTV.uz: 45 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Sport.uz: 69 (https://iptvx.one/epg/epg_noarch.xml.gz)
-TaraqqiyotTV.uz: 57 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Toshkent.uz: 86 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Milliy.uz: 28 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Navo.uz: 9 (https://iptvx.one/epg/epg_noarch.xml.gz)
+NurafshonTV.uz: 51 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Ozbekiston24.uz: 82 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+OzbekistonTarixi.uz: 52 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+RenessansTV.uz: 31 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+SevimliTV.uz: 32 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Sport.uz: 57 (https://iptvx.one/epg/epg_noarch.xml.gz)
+TaraqqiyotTV.uz: 38 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Toshkent.uz: 70 (https://iptvx.one/epg/epg_noarch.xml.gz)
 UzReportTV.uz: 39 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-Yoshlar.uz: 28 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
-ZorTV.uz: 76 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+Yoshlar.uz: 9 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
+ZorTV.uz: 56 (https://www.open-epg.com/files/uzbekistan1.xml.gz)
 
 Джерела:
-https://iptvx.one/epg/epg_noarch.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 43), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 1), Ozbekiston24.uz (Ozbekiston 24 [UZ], 51), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
-http://epg.it999.ru/epg.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 72)
-https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz: каналів 0: 
+https://iptvx.one/epg/epg_noarch.xml.gz: каналів 8: Bolajon.uz (Bolajon Telekanali [UZ], 53), FTV.uz (FTV Telekanali [UZ], 33), FutbolTV.uz (Futbol TV Telekanali [UZ], 47), Kinoteatr.uz (Kinoteatr [UZ], 38), Navo.uz (Navo Telekanali [UZ], 9), Ozbekiston24.uz (Ozbekiston 24 [UZ], 36), Sport.uz (Sport [UZ], 57), Toshkent.uz (Toshkent [UZ], 70)
+http://epg.it999.ru/epg.xml.gz: каналів 2: FutbolTV.uz (Futbol TV UZ, 74), Sport.uz (Sport HD UZ, 57)
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz: каналів 1: FutbolTV.uz (Футбол (Россия) [RU], 41)
 https://iptv-epg.org/files/epg-uz.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
-https://iptvx.one/epg/epg.xml.gz: каналів 10: Bolajon.uz (Bolajon Telekanali [UZ], 67), Dunyoboylab.uz (Dunyo [UZ], 2), FTV.uz (FTV Telekanali [UZ], 43), FutbolTV.uz (Futbol TV Telekanali [UZ], 58), Kinoteatr.uz (Kinoteatr [UZ], 47), Navo.uz (Navo Telekanali [UZ], 21), Ozbekiston.uz (Ozbekiston [UZ], 1), Ozbekiston24.uz (Ozbekiston 24 [UZ], 51), Sport.uz (Sport [UZ], 69), Toshkent.uz (Toshkent [UZ], 86)
-http://epg.one/epg2.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 72)
+https://iptvx.one/epg/epg.xml.gz: каналів 8: Bolajon.uz (Bolajon Telekanali [UZ], 53), FTV.uz (FTV Telekanali [UZ], 33), FutbolTV.uz (Futbol TV Telekanali [UZ], 47), Kinoteatr.uz (Kinoteatr [UZ], 38), Navo.uz (Navo Telekanali [UZ], 9), Ozbekiston24.uz (Ozbekiston 24 [UZ], 36), Sport.uz (Sport [UZ], 57), Toshkent.uz (Toshkent [UZ], 70)
+http://epg.one/epg2.xml.gz: каналів 2: FutbolTV.uz (Futbol TV UZ, 74), Sport.uz (Sport HD UZ, 57)
 https://epg.pw/xmltv/epg_UZ.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
-https://www.open-epg.com/files/uzbekistan1.xml.gz: каналів 22: Aqlvoy.uz (Aqlvoy.uz, 24), Bolajon.uz (Bolajon.uz, 52), DasturxonTV.uz (Dasturxon-TV.uz, 27), Dunyoboylab.uz (Dunyo bo`ylab HD.uz, 1), FTV.uz (FTV HD.uz, 32), Kinoteatr.uz (Kinoteatr.uz, 36), Madaniyatvamarifat.uz (Madaniyat va Marifat.uz, 68), Mahalla.uz (Mahalla.uz, 2), Milliy.uz (Milliy TV.uz, 38), Navo.uz (Navo.uz, 20), NurafshonTV.uz (Nurafshon TV.uz, 66), Ozbekiston.uz (Ozbekiston.uz, 1), Ozbekiston24.uz (Ozbekiston 24.uz, 112), OzbekistonTarixi.uz (O'zbekiston Tarixi HD.uz, 69), RenessansTV.uz (Renessans TV.uz, 42), SevimliTV.uz (Sevimli TV.uz, 45), Sport.uz (Sport UZ.uz, 52), TaraqqiyotTV.uz (Taraqqiyot TV.uz, 57), Toshkent.uz (Toshkent.uz, 66), UzReportTV.uz (UzReport HD.uz, 39), Yoshlar.uz (Yoshlar HD.uz, 28), ZorTV.uz (ZOR TV.uz, 76)
+https://www.open-epg.com/files/uzbekistan1.xml.gz: каналів 20: Aqlvoy.uz (Aqlvoy.uz, 18), Bolajon.uz (Bolajon.uz, 38), DasturxonTV.uz (Dasturxon-TV.uz, 21), FTV.uz (FTV HD.uz, 22), Kinoteatr.uz (Kinoteatr.uz, 28), Madaniyatvamarifat.uz (Madaniyat va Marifat.uz, 50), Mahalla.uz (Mahalla.uz, 2), Milliy.uz (Milliy TV.uz, 28), Navo.uz (Navo.uz, 9), NurafshonTV.uz (Nurafshon TV.uz, 51), Ozbekiston24.uz (Ozbekiston 24.uz, 82), OzbekistonTarixi.uz (O'zbekiston Tarixi HD.uz, 52), RenessansTV.uz (Renessans TV.uz, 31), SevimliTV.uz (Sevimli TV.uz, 32), Sport.uz (Sport UZ.uz, 40), TaraqqiyotTV.uz (Taraqqiyot TV.uz, 38), Toshkent.uz (Toshkent.uz, 49), UzReportTV.uz (UzReport HD.uz, 39), Yoshlar.uz (Yoshlar HD.uz, 9), ZorTV.uz (ZOR TV.uz, 56)
 
 Канали з ознакою Узбекистану, які не вдалося зіставити з каталогом:
 11959 | BollywooD UZ
