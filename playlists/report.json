@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:29:40Z",
+ "generated": "2026-12-03T04:34:58Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -155,7 +155,8 @@
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "BIZCinema.uz",
@@ -183,7 +184,8 @@
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "BIZMusic.uz",
@@ -211,7 +213,8 @@
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "BIZTV.uz",
@@ -268,7 +271,8 @@
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "DasturxonTV.uz",
@@ -329,7 +333,7 @@
    "kind": "hls",
    "height": null,
    "error": null,
-   "ms": 2459
+   "ms": 2317
   },
   {
    "channel": "FutbolTV.uz",
@@ -341,7 +345,7 @@
    "kind": "hls",
    "height": 1080,
    "error": null,
-   "ms": 2893
+   "ms": 2776
   },
   {
    "channel": "Kinoteatr.uz",
@@ -437,7 +441,8 @@
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "http": 403,
+   "error": "HTTP 403"
   },
   {
    "channel": "MuzTVUzbekistan.uz",
@@ -469,7 +474,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 2853
+   "ms": 2731
   },
   {
    "channel": "MY5.uz",
