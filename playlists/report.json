@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-03T04:34:58Z",
+ "generated": "2026-12-04T03:46:02Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
-   "entries": 38,
-   "new_streams": 38
+   "entries": 39,
+   "new_streams": 39
   },
   {
    "source": "local/manual.m3u",
@@ -329,11 +329,9 @@
    "url": "http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8",
    "source": "iptv-org/iptv/streams/uz.m3u",
    "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": null,
-   "error": null,
-   "ms": 2317
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
   },
   {
    "channel": "FutbolTV.uz",
@@ -341,11 +339,11 @@
    "url": "https://stream3.cinerama.uz/1010/video.m3u8",
    "source": "local/manual.m3u",
    "iptv_org": false,
-   "ok": true,
+   "ok": false,
    "kind": "hls",
    "height": 1080,
-   "error": null,
-   "ms": 2776
+   "error": "порожній сегмент",
+   "ms": 3822
   },
   {
    "channel": "Kinoteatr.uz",
@@ -356,6 +354,16 @@
    "ok": false,
    "http": 451,
    "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": false,
+   "http": 404,
+   "error": "HTTP 404"
   },
   {
    "channel": "Kinoteatr.uz",
@@ -474,7 +482,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 2731
+   "ms": 2314
   },
   {
    "channel": "MY5.uz",
