@@ -1,5 +1,5 @@
 #EXTM3U
-# Згенеровано tools/streams/build.py 2026-12-04 03:46 UTC
+# Згенеровано tools/streams/build.py 2026-12-05 03:11 UTC
 
 #EXTINF:-1 tvg-id="AndijonMTRK.uz@SD" tvg-logo="https://i.imgur.com/EGPAvom.jpeg" group-title="general",Andijon MTRK (576i) [Geo-blocked]
 https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
@@ -37,6 +37,8 @@ https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1018/playlist.m3u8
 #EXTINF:-1 tvg-id="FutbolTV.uz@HD" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" group-title="sports",Futbol TV (1080p) [Geo-blocked]
 http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="movies",Kinoteatr (576p)
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="movies",Kinoteatr (1080p) [Geo-blocked]
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Madaniyatvamarifat.uz@SD" tvg-logo="https://i.imgur.com/eeNLXCP.png" group-title="general",Madaniyat va ma'rifat (576p) [Geo-blocked]
@@ -55,6 +57,8 @@ https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
 https://st.my5.media/hls/hd/index.m3u8
 #EXTINF:-1 tvg-id="MY5.uz@SD" tvg-logo="https://i.imgur.com/bjlzu5k.png" group-title="entertainment",MY5 (576p) [Geo-blocked]
 https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="general",Navo (576p)
+http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="general",Navo [YouTube]
 https://www.youtube.com/channel/UCJulUprbsYQg5oDfmAnAtwg/live
 #EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="general",Navo (576p) [Geo-blocked]
