@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:11:15Z",
+ "generated": "2026-12-06T03:00:36Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -33,7 +33,7 @@
   },
   {
    "source": "nexonic-technologies/nexonic-iptv/playlists/countries/uz.m3u",
-   "entries": 3,
+   "entries": 30,
    "new_streams": 0
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "source": "IMAN-Py/open-tv-atlas/playlists/uzb/general.m3u",
-   "entries": 15,
+   "entries": 16,
    "new_streams": 0
   },
   {
@@ -123,7 +123,7 @@
   },
   {
    "source": "IMAN-Py/open-tv-atlas/playlists/uzb/all.m3u",
-   "entries": 39,
+   "entries": 40,
    "new_streams": 0
   },
   {
@@ -343,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 3091
+   "ms": 3216
   },
   {
    "channel": "Kinoteatr.uz",
@@ -365,7 +365,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1581
+   "ms": 2271
   },
   {
    "channel": "Kinoteatr.uz",
@@ -484,7 +484,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 2353
+   "ms": 2749
   },
   {
    "channel": "MY5.uz",
@@ -515,7 +515,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1615
+   "ms": 2265
   },
   {
    "channel": "Navo.uz",
