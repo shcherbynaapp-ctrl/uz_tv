@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:51:44Z",
+ "generated": "2026-12-11T03:50:57Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -33,8 +33,7 @@
   },
   {
    "source": "nexonic-technologies/nexonic-iptv/playlists/countries/uz.m3u",
-   "entries": 29,
-   "new_streams": 0
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "0uand/iptv-mundial/countries/uz.m3u",
@@ -43,7 +42,7 @@
   },
   {
    "source": "IMAN-Py/open-tv-atlas/playlists/uzb/general.m3u",
-   "entries": 16,
+   "entries": 2,
    "new_streams": 0
   },
   {
@@ -123,12 +122,12 @@
   },
   {
    "source": "IMAN-Py/open-tv-atlas/playlists/uzb/all.m3u",
-   "entries": 40,
+   "entries": 8,
    "new_streams": 0
   },
   {
    "source": "AdeelWajid/iptv_validated_list/playlists/countries/uz.m3u",
-   "entries": 32,
+   "entries": 2,
    "new_streams": 0
   },
   {
@@ -275,7 +274,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1577
+   "ms": 1787
   },
   {
    "channel": "Kinoteatr.uz",
@@ -306,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1603
+   "ms": 1806
   },
   {
    "channel": "Navo.uz",
@@ -344,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 3988
+   "ms": 4448
   },
   {
    "channel": "FutbolTV.uz",
@@ -652,7 +651,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 1937
+   "ms": 2902
   },
   {
    "channel": "MY5.uz",
