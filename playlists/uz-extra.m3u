@@ -1,5 +1,5 @@
 #EXTM3U
-# Згенеровано tools/streams/build.py 2026-12-11 03:50 UTC
+# Згенеровано tools/streams/build.py 2026-12-12 03:38 UTC
 
 #EXTINF:-1 tvg-id="AndijonMTRK.uz@SD" tvg-logo="https://i.imgur.com/EGPAvom.jpeg" group-title="general",Andijon MTRK (576i) [Geo-blocked]
 https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
