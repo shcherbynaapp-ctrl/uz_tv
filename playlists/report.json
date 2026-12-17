@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:51:46Z",
+ "generated": "2026-12-17T02:53:51Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -274,7 +274,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1703
+   "ms": 1424
   },
   {
    "channel": "Kinoteatr.uz",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1676
+   "ms": 1457
   },
   {
    "channel": "Navo.uz",
@@ -343,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 4002
+   "ms": 4595
   },
   {
    "channel": "FutbolTV.uz",
@@ -651,7 +651,7 @@
    "kind": "hls",
    "height": 720,
    "error": null,
-   "ms": 2708
+   "ms": 2316
   },
   {
    "channel": "MY5.uz",
