@@ -1,19 +1,19 @@
-Оновлено: 2026-12-22 01:47 UTC
-Каналів з програмою: 5 з 72, передач: 173
+Оновлено: 2026-12-23 01:46 UTC
+Каналів з програмою: 5 з 72, передач: 170
 
 Bolajon.uz: 1 (https://iptvx.one/epg/epg_noarch.xml.gz)
-FTV.uz: 23 (https://iptvx.one/epg/epg_noarch.xml.gz)
+FTV.uz: 26 (https://iptvx.one/epg/epg_noarch.xml.gz)
 FutbolTV.uz: 57 (https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz)
 Ozbekiston24.uz: 38 (https://iptvx.one/epg/epg_noarch.xml.gz)
-Toshkent.uz: 54 (https://iptvx.one/epg/epg_noarch.xml.gz)
+Toshkent.uz: 48 (https://iptvx.one/epg/epg_noarch.xml.gz)
 
 Джерела:
-https://iptvx.one/epg/epg_noarch.xml.gz: каналів 5: Bolajon.uz (Bolajon Telekanali [UZ], 1), FTV.uz (FTV Telekanali [UZ], 23), FutbolTV.uz (Futbol TV Telekanali [UZ], 54), Ozbekiston24.uz (Ozbekiston 24 [UZ], 38), Toshkent.uz (Toshkent [UZ], 54)
-http://epg.it999.ru/epg.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 30)
+https://iptvx.one/epg/epg_noarch.xml.gz: каналів 5: Bolajon.uz (Bolajon Telekanali [UZ], 1), FTV.uz (FTV Telekanali [UZ], 26), FutbolTV.uz (Futbol TV Telekanali [UZ], 55), Ozbekiston24.uz (Ozbekiston 24 [UZ], 38), Toshkent.uz (Toshkent [UZ], 48)
+http://epg.it999.ru/epg.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 29)
 https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz: каналів 1: FutbolTV.uz (Футбол (Россия) [RU], 57)
 https://iptv-epg.org/files/epg-uz.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
-https://iptvx.one/epg/epg.xml.gz: каналів 5: Bolajon.uz (Bolajon Telekanali [UZ], 1), FTV.uz (FTV Telekanali [UZ], 23), FutbolTV.uz (Futbol TV Telekanali [UZ], 54), Ozbekiston24.uz (Ozbekiston 24 [UZ], 38), Toshkent.uz (Toshkent [UZ], 54)
-http://epg.one/epg2.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 30)
+https://iptvx.one/epg/epg.xml.gz: каналів 5: Bolajon.uz (Bolajon Telekanali [UZ], 1), FTV.uz (FTV Telekanali [UZ], 26), FutbolTV.uz (Futbol TV Telekanali [UZ], 55), Ozbekiston24.uz (Ozbekiston 24 [UZ], 38), Toshkent.uz (Toshkent [UZ], 48)
+http://epg.one/epg2.xml.gz: каналів 1: FutbolTV.uz (Futbol TV UZ, 29)
 https://epg.pw/xmltv/epg_UZ.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
 https://www.open-epg.com/files/uzbekistan1.xml.gz: помилка HTTPError: HTTP Error 404: Not Found
 
