@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:59:02Z",
+ "generated": "2026-12-23T02:57:28Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -274,7 +274,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1887
+   "ms": 1862
   },
   {
    "channel": "Kinoteatr.uz",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1836
+   "ms": 1871
   },
   {
    "channel": "Navo.uz",
@@ -343,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 4867
+   "ms": 3504
   },
   {
    "channel": "FutbolTV.uz",
@@ -647,11 +647,8 @@
    "url": "https://st.my5.media/hls/hd/index.m3u8",
    "source": "gpucc/iptv_nexus/iptv/streams/uz.m3u",
    "iptv_org": false,
-   "ok": true,
-   "kind": "hls",
-   "height": 720,
-   "error": null,
-   "ms": 3110
+   "ok": false,
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "channel": "MY5.uz",
