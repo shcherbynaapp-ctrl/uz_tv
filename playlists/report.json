@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:58:22Z",
+ "generated": "2026-12-26T02:54:29Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -235,6 +235,37 @@
    "error": "HTTP 403"
   },
   {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+   "source": "iptv-org/iptv/streams/uz.m3u",
+   "iptv_org": true,
+   "ok": true,
+   "kind": "hls",
+   "height": 576,
+   "error": null,
+   "ms": 1425
+  },
+  {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8",
+   "source": "kilirushi/iptv/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "http": 451,
+   "error": "геоблок (заглушка /blocked/)"
+  },
+  {
+   "channel": "Kinoteatr.uz",
+   "name": "Kinoteatr",
+   "url": "http://st5.allplay.uz/iptv/96/tracks-v2a1/mono.m3u8",
+   "source": "udayshankarv/iptv/channels/uz.m3u",
+   "iptv_org": false,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
    "channel": "Milliy.uz",
    "name": "Milliy",
    "url": "http://milliy.tv/hls/index.m3u8",
@@ -265,37 +296,6 @@
    "error": "HTTP 403"
   },
   {
-   "channel": "Kinoteatr.uz",
-   "name": "Kinoteatr",
-   "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
-   "source": "iptv-org/iptv/streams/uz.m3u",
-   "iptv_org": true,
-   "ok": true,
-   "kind": "hls",
-   "height": 576,
-   "error": null,
-   "ms": 1960
-  },
-  {
-   "channel": "Kinoteatr.uz",
-   "name": "Kinoteatr",
-   "url": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8",
-   "source": "kilirushi/iptv/uz.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "http": 451,
-   "error": "геоблок (заглушка /blocked/)"
-  },
-  {
-   "channel": "Kinoteatr.uz",
-   "name": "Kinoteatr",
-   "url": "http://st5.allplay.uz/iptv/96/tracks-v2a1/mono.m3u8",
-   "source": "udayshankarv/iptv/channels/uz.m3u",
-   "iptv_org": false,
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
    "channel": "Navo.uz",
    "name": "Navo",
    "url": "http://185.121.1.163:8083/Navo/index.m3u8",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1956
+   "ms": 1436
   },
   {
    "channel": "Navo.uz",
@@ -343,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 3153
+   "ms": 4043
   },
   {
    "channel": "FutbolTV.uz",
