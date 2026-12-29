@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:58:03Z",
+ "generated": "2026-12-29T04:07:42Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -164,7 +164,7 @@
    "source": "ql-fa/A/streams/uz.m3u",
    "iptv_org": false,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "channel": "BIZMusic.uz",
@@ -193,7 +193,7 @@
    "source": "ql-fa/A/streams/uz.m3u",
    "iptv_org": false,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "channel": "BIZTV.uz",
@@ -222,7 +222,7 @@
    "source": "ql-fa/A/streams/uz.m3u",
    "iptv_org": false,
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "channel": "CheksizTV.uz",
@@ -244,7 +244,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1416
+   "ms": 1421
   },
   {
    "channel": "Kinoteatr.uz",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1440
+   "ms": 1420
   },
   {
    "channel": "Navo.uz",
@@ -343,7 +343,7 @@
    "kind": "hls",
    "height": 1080,
    "error": "порожній сегмент",
-   "ms": 3881
+   "ms": 3744
   },
   {
    "channel": "FutbolTV.uz",
