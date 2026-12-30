@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:07:42Z",
+ "generated": "2026-12-30T02:58:36Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -244,7 +244,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1421
+   "ms": 1580
   },
   {
    "channel": "Kinoteatr.uz",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 1420
+   "ms": 1675
   },
   {
    "channel": "Navo.uz",
@@ -340,10 +340,7 @@
    "source": "local/manual.m3u",
    "iptv_org": false,
    "ok": false,
-   "kind": "hls",
-   "height": 1080,
-   "error": "порожній сегмент",
-   "ms": 3744
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "channel": "FutbolTV.uz",
@@ -352,8 +349,7 @@
    "source": "kilirushi/iptv/uz.m3u",
    "iptv_org": false,
    "ok": false,
-   "http": 451,
-   "error": "геоблок (заглушка /blocked/)"
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "channel": "YangiKulguTV.uz",
