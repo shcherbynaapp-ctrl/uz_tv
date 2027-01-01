@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:24:45Z",
+ "generated": "2027-01-01T09:45:45Z",
  "sources": [
   {
    "source": "iptv-org/iptv/streams/uz.m3u",
@@ -244,7 +244,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 2359
+   "ms": 1453
   },
   {
    "channel": "Kinoteatr.uz",
@@ -305,7 +305,7 @@
    "kind": "hls",
    "height": 576,
    "error": null,
-   "ms": 3819
+   "ms": 1976
   },
   {
    "channel": "Navo.uz",
